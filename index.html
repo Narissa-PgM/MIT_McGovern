@@ -1,0 +1,804 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>McGovern Institute Administration and Finance | Candidate work sample</title>
+<style>
+:root{--red:#a51c30;--dark:#751426;--ink:#22303a;--muted:#55636e;--line:#d9e0e3;--bg:#f4f6f7;--blue:#416b7d;--green:#35644e;--gold:#9a7037}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Cambria,Georgia,serif}
+button,input,select{font:inherit;color:inherit}
+a{color:var(--dark)}
+:focus-visible{outline:3px solid #286f9c;outline-offset:2px}
+h1,h2,h3,h4,p{margin:0}
+.wrap{max-width:1240px;margin:auto;padding:0 24px}
+.mast{background:#fff;border-top:5px solid var(--red);border-bottom:1px solid var(--line);padding:22px 0 16px}
+.mast .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;align-items:flex-start}
+.eyebrow{font-size:11.5px;letter-spacing:.1em;color:var(--dark);font-weight:700;text-transform:uppercase}
+.mast h1{font-size:clamp(28px,3.2vw,40px);line-height:1.1;margin:4px 0 4px}
+.mast .sub{font-size:16px;color:#33424d}
+.mission{font-size:14px;color:#3d4a54;margin-top:6px;max-width:820px}.mission a{font-size:12px}
+.mast-links{display:flex;gap:6px;flex-wrap:wrap}
+.mast-links a{font-size:13.5px;text-decoration:none;border:1px solid #bcc7cd;border-radius:6px;padding:7px 11px;background:#fff}
+.mast-links a.primary{background:var(--dark);color:#fff;border-color:var(--dark)}
+nav{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 4px 12px #20304008}
+nav .wrap{display:flex;gap:2px;overflow:auto;padding-top:6px;padding-bottom:6px}
+nav button{border:0;background:none;padding:8px 12px;border-radius:5px;white-space:nowrap;font-size:14px;cursor:pointer}
+nav button:hover,nav button[aria-current=true]{background:#f8eeee;color:var(--dark)}
+main{padding:14px 0 40px}
+section{scroll-margin-top:64px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px 24px;margin:14px 0}
+.panel>h2{font-size:25px;line-height:1.2;margin:3px 0 4px}
+.lede{color:var(--muted);max-width:92ch}
+.flag{display:inline-block;background:#fff3e6;border:1px solid #b87e51;color:var(--dark);font-size:11.5px;font-weight:700;letter-spacing:.05em;padding:4px 9px;border-radius:4px;margin:8px 0}
+.source{font-size:12.5px;color:var(--muted);margin-top:8px}
+.grid{display:grid;gap:10px}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.g2{grid-template-columns:repeat(2,minmax(0,1fr))}.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.tile{border:1px solid var(--line);border-radius:9px;padding:12px 14px;background:#fff;min-width:0}
+.ctx .tile{background:#f8f7f4;border:0;border-left:3px solid #d7c5a7;display:flex;gap:12px;align-items:center;font-size:14px}
+.ctx strong{font-size:26px;color:#594524;white-space:nowrap}
+.kpi{border-top:3px solid var(--blue)}
+.kpi .lab{font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.kpi strong{display:block;font-size:32px;line-height:1.15;color:var(--dark);font-variant-numeric:tabular-nums}
+.kpi small{font-size:13px;color:var(--muted)}
+.tabs{display:flex;gap:4px;background:#f1f3f4;border:1px solid var(--line);border-radius:8px;padding:4px;margin:12px 0}
+.tabs button{flex:1;border:0;background:none;border-radius:5px;padding:9px 8px;font-weight:700;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--dark);color:#fff}
+.report{border-top:3px solid var(--red);padding-top:14px}
+.report h3{font-size:clamp(21px,2.4vw,28px);line-height:1.2}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0}
+.fig{margin:0;border:1px solid #dce2e5;border-radius:9px;background:#fff;padding:10px 12px;min-width:0}
+.fig-h{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:14px}
+.zoom{font-size:12px;padding:3px 9px;border:1px solid var(--line);border-radius:5px;background:#f4f6f7;cursor:pointer}
+.fig svg{display:block;width:100%;max-width:440px;height:auto;max-height:170px;margin:6px auto 2px;font-family:Cambria,Georgia,serif}
+.fig figcaption{font-size:12.5px;color:var(--muted)}
+svg .v{font-size:11.5px;font-weight:700;fill:#22303a}svg .a{font-size:10.5px;fill:#55636e}svg .l{font-size:11.5px;fill:#22303a}
+.rbody{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:14px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:#edf1f3;font-size:12.5px;color:#314754}
+td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.scroll{overflow:auto;border:1px solid var(--line);border-radius:8px}
+.call{border-left:4px solid var(--red);border-radius:0 8px 8px 0;background:#faf1f2;padding:12px 14px;margin-top:12px}
+.call .lab{font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;font-weight:700;color:var(--dark)}
+.btn{border:1px solid #bcc7cd;border-radius:6px;background:#fff;padding:7px 12px;cursor:pointer;font-size:14px}
+.btn.primary{background:var(--dark);border-color:var(--dark);color:#fff}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.controls{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin:10px 0}
+.controls label{display:block;font-size:12.5px;font-weight:700;background:#f7f9fa;border:1px solid #dce2e4;border-radius:7px;padding:8px 9px}
+.controls input{width:100%;margin-top:4px}
+.controls output{float:right;font-weight:400}
+.bar{display:inline-block;width:70px;height:8px;background:#e6ebee;border-radius:4px;vertical-align:middle;margin-right:6px;overflow:hidden}.bar i{display:block;height:100%;background:var(--blue)}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:1px 8px;border-radius:10px;border:1px solid}
+.t-ok{color:#35644e;background:#e5efe9;border-color:#b9d3c4}.t-def{color:#7a5a20;background:#faf1e2;border-color:#e2cfa6}.t-gov{color:#416b7d;background:#eaf0f3;border-color:#c3d2da}.t-no{color:#a51c30;background:#faecee;border-color:#e3b7bf}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;align-items:start}
+.steps{margin:6px 0;padding-left:20px;font-size:14.5px}.steps li{margin:4px 0}
+.plan .tile{border-top:3px solid var(--blue)}.plan .tile:nth-child(2){border-top-color:var(--gold)}.plan .tile:nth-child(3){border-top-color:var(--red)}
+.plan h3{font-size:18px;margin:2px 0 4px}
+.cov-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:10px}
+.cov{border:1px solid var(--line);border-top:3px solid var(--blue);border-radius:8px;padding:11px 12px}
+.cov:nth-child(2){border-top-color:var(--red)}.cov:nth-child(3){border-top-color:var(--gold)}
+.cov h3{font-size:16px;margin-bottom:6px}.cov ul{list-style:none;margin:0;padding:0}
+.cov li{display:flex;flex-direction:column;gap:2px;padding:7px 0;border-top:1px solid var(--line);font-size:14px;line-height:1.3}.cov li:first-child{border-top:0}
+.cov li button,.cov li a{align-self:flex-start;border:0;background:none;padding:0;color:#294f60;font-size:13px;text-decoration:underline;text-underline-offset:2px;cursor:pointer}
+.decide{font-weight:700;margin-top:8px}
+dialog{width:min(820px,calc(100% - 24px));max-height:88vh;border:1px solid var(--line);border-radius:12px;padding:20px 22px;box-shadow:0 20px 80px #192b3d45}
+dialog::backdrop{background:#26333d88}
+dialog svg{display:block;width:100%;max-width:760px;height:auto;margin:auto;font-family:Cambria,Georgia,serif}
+dialog .more{font-size:14.5px}dialog .more p{margin:6px 0}
+
+nav .ni{position:relative;flex:none}
+nav .ni>button{border:0;background:none;padding:8px 12px;border-radius:5px;white-space:nowrap;font-size:14px;cursor:pointer}
+nav .ni>button:hover,nav .ni>button[aria-current=true],nav .ni:focus-within>button{background:#f8eeee;color:var(--dark)}
+nav .ni>button .car{font-size:10px;margin-left:4px;color:#8a97a0}
+nav .sub{display:none;position:absolute;left:0;top:100%;min-width:230px;background:#fff;border:1px solid var(--line);border-top:3px solid var(--red);border-radius:0 0 8px 8px;box-shadow:0 12px 28px #1c2b3a22;padding:6px;z-index:20}
+nav .sub button{display:block;width:100%;text-align:left;border:0;background:none;padding:7px 10px;border-radius:5px;font-size:13.5px;cursor:pointer;white-space:nowrap}
+nav .sub button:hover,nav .sub button:focus-visible{background:#f4f6f7;color:var(--dark)}
+nav .fi-btn{margin-left:auto;border:1px solid #bcc7cd!important;background:#fff!important;font-weight:700}
+@media(hover:hover) and (min-width:900px){nav .wrap{overflow:visible}nav .ni:hover .sub,nav .ni:focus-within .sub{display:block}nav .ni:nth-last-child(-n+3) .sub{left:auto;right:0}}
+[id]{scroll-margin-top:72px}
+.fidx{width:min(980px,calc(100% - 24px))}
+.fidx-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.fidx-grid section{border:1px solid var(--line);border-top:3px solid var(--blue);border-radius:8px;padding:10px 12px;margin:0;scroll-margin:0}
+.fidx-grid section:nth-child(3n+2){border-top-color:var(--red)}.fidx-grid section:nth-child(3n){border-top-color:var(--gold)}
+.fidx-grid h3{font-size:16px;margin:0 0 4px}.fidx-grid h3 button{border:0;background:none;padding:0;font:inherit;font-weight:700;color:var(--ink);cursor:pointer;text-align:left}
+.fidx-grid ul{list-style:none;margin:0;padding:0}.fidx-grid li button{border:0;background:none;padding:4px 0;font-size:14px;color:#294f60;text-decoration:underline;text-underline-offset:2px;cursor:pointer;text-align:left}
+@media(max-width:760px){.fidx-grid{grid-template-columns:1fr}}
+.bring{display:grid;grid-template-columns:150px 1fr;gap:14px;align-items:center;background:#fff;border:1px solid var(--line);border-left:4px solid var(--red);border-radius:10px;padding:12px 16px;margin:14px 0 0}
+.bring-h{display:flex;flex-direction:column;gap:2px}.bring-h b{font-size:16px}.bring-h a{font-size:12.5px}
+.bring-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.bring-g p{font-size:14px;color:var(--muted);line-height:1.3}.bring-g strong{display:block;font-size:22px;color:var(--dark);line-height:1.15;margin-bottom:2px}
+.boundary{border-left:4px solid var(--blue);background:#f2f6f8;border-radius:0 8px 8px 0;padding:10px 14px;margin-top:12px;max-width:95ch}
+.boundary .lab{font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;font-weight:700;color:#2f5566;margin-bottom:3px}.boundary p{font-size:14.5px}
+@media(max-width:760px){.ctx strong{display:block}.bring{grid-template-columns:1fr;gap:8px}.bring-g{grid-template-columns:1fr;gap:6px}.bring-g strong{display:inline;font-size:17px;margin-right:6px}}
+footer{padding:12px 0 28px;font-size:13px;color:var(--muted)}
+@media(max-width:980px){.controls{grid-template-columns:repeat(3,minmax(0,1fr))}.g4{grid-template-columns:repeat(2,minmax(0,1fr))}.cov-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){.wrap{padding:0 14px}.panel{padding:16px}.g3,.g2,.figs,.rbody,.split,.cov-grid{grid-template-columns:1fr}.controls{grid-template-columns:1fr 1fr}.ctx .tile{display:block}.tabs button{padding:8px 4px;font-size:14px}}
+@media print{@page{size:letter;margin:.5in}body{background:#fff;font-size:11pt}.mast,nav,footer,.no-print,main>section:not(#reports),#reports>.tabs,#reports>.lede,#reports>h2,#reports>.eyebrow,dialog{display:none!important}.panel{border:0;padding:0;margin:0}.zoom{display:none}.fig{break-inside:avoid}.fig svg{max-height:125pt}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+svg text.v{paint-order:stroke;stroke:#fff;stroke-width:3px;stroke-linejoin:round}
+
+.bring{display:grid;grid-template-columns:150px 1fr;gap:14px;align-items:center;background:#fff;border:1px solid var(--line);border-left:4px solid var(--red);border-radius:10px;padding:12px 16px;margin:14px 0 0}
+.bring-h{display:flex;flex-direction:column;gap:2px}.bring-h b{font-size:16px}.bring-h a{font-size:12.5px}
+.bring-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.bring-g p{font-size:14px;color:var(--muted);line-height:1.3}.bring-g strong{display:block;font-size:22px;color:var(--dark);line-height:1.15;margin-bottom:2px}
+.boundary{border-left:4px solid var(--blue);background:#f2f6f8;border-radius:0 8px 8px 0;padding:10px 14px;margin-top:12px;max-width:95ch}
+.boundary .lab{font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;font-weight:700;color:#2f5566;margin-bottom:3px}.boundary p{font-size:14.5px}
+@media(max-width:760px){.ctx strong{display:block}.bring{grid-template-columns:1fr;gap:8px}.bring-g{grid-template-columns:1fr;gap:6px}.bring-g strong{display:inline;font-size:17px;margin-right:6px}}
+footer{padding:12px 0 28px;font-size:13px;color:var(--muted)}
+@media(max-width:980px){.controls{grid-template-columns:repeat(3,minmax(0,1fr))}.g4{grid-template-columns:repeat(2,minmax(0,1fr))}.cov-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){.wrap{padding:0 14px}.panel{padding:16px}.g3,.g2,.figs,.rbody,.split,.cov-grid{grid-template-columns:1fr}.controls{grid-template-columns:1fr 1fr}.ctx .tile{display:block}.tabs button{padding:8px 4px;font-size:14px}}
+@media print{@page{size:letter;margin:.5in}body{background:#fff;font-size:11pt}.mast,nav,footer,.no-print,main>section:not(#reports),#reports>.tabs,#reports>.lede,#reports>h2,#reports>.eyebrow,dialog{display:none!important}.panel{border:0;padding:0;margin:0}.zoom{display:none}.fig{break-inside:avoid}.fig svg{max-height:125pt}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+svg text.v{paint-order:stroke;stroke:#fff;stroke-width:3px;stroke-linejoin:round}
+
+.bring{display:grid;grid-template-columns:150px 1fr;gap:14px;align-items:center;background:#fff;border:1px solid var(--line);border-left:4px solid var(--red);border-radius:10px;padding:12px 16px;margin:14px 0 0}
+.bring-h{display:flex;flex-direction:column;gap:2px}.bring-h b{font-size:16px}.bring-h a{font-size:12.5px}
+.bring-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.bring-g p{font-size:14px;color:var(--muted);line-height:1.3}.bring-g strong{display:block;font-size:22px;color:var(--dark);line-height:1.15;margin-bottom:2px}
+.boundary{border-left:4px solid var(--blue);background:#f2f6f8;border-radius:0 8px 8px 0;padding:10px 14px;margin-top:12px;max-width:95ch}
+.boundary .lab{font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;font-weight:700;color:#2f5566;margin-bottom:3px}.boundary p{font-size:14.5px}
+@media(max-width:760px){.ctx strong{display:block}.bring{grid-template-columns:1fr;gap:8px}.bring-g{grid-template-columns:1fr;gap:6px}.bring-g strong{display:inline;font-size:17px;margin-right:6px}}
+footer{padding:12px 0 28px;font-size:13px;color:var(--muted)}
+@media(max-width:980px){.controls{grid-template-columns:repeat(3,minmax(0,1fr))}.g4{grid-template-columns:repeat(2,minmax(0,1fr))}.cov-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){.wrap{padding:0 14px}.panel{padding:16px}.g3,.g2,.figs,.rbody,.split,.cov-grid{grid-template-columns:1fr}.controls{grid-template-columns:1fr 1fr}.ctx .tile{display:block}.tabs button{padding:8px 4px;font-size:14px}}
+@media print{@page{size:letter;margin:.5in}body{background:#fff;font-size:11pt}.mast,nav,footer,.no-print,main>section:not(#reports),#reports>.tabs,#reports>.lede,#reports>h2,#reports>.eyebrow,dialog{display:none!important}.panel{border:0;padding:0;margin:0}.zoom{display:none}.fig{break-inside:avoid}.fig svg{max-height:125pt}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+
+.bring{display:grid;grid-template-columns:150px 1fr;gap:14px;align-items:center;background:#fff;border:1px solid var(--line);border-left:4px solid var(--red);border-radius:10px;padding:12px 16px;margin:14px 0 0}
+.bring-h{display:flex;flex-direction:column;gap:2px}.bring-h b{font-size:16px}.bring-h a{font-size:12.5px}
+.bring-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.bring-g p{font-size:14px;color:var(--muted);line-height:1.3}.bring-g strong{display:block;font-size:22px;color:var(--dark);line-height:1.15;margin-bottom:2px}
+.boundary{border-left:4px solid var(--blue);background:#f2f6f8;border-radius:0 8px 8px 0;padding:10px 14px;margin-top:12px;max-width:95ch}
+.boundary .lab{font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;font-weight:700;color:#2f5566;margin-bottom:3px}.boundary p{font-size:14.5px}
+@media(max-width:760px){.ctx strong{display:block}.bring{grid-template-columns:1fr;gap:8px}.bring-g{grid-template-columns:1fr;gap:6px}.bring-g strong{display:inline;font-size:17px;margin-right:6px}}
+footer{padding:12px 0 28px;font-size:13px;color:var(--muted)}
+@media(max-width:980px){.controls{grid-template-columns:repeat(3,minmax(0,1fr))}.g4{grid-template-columns:repeat(2,minmax(0,1fr))}.cov-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){.wrap{padding:0 14px}.panel{padding:16px}.g3,.g2,.figs,.rbody,.split,.cov-grid{grid-template-columns:1fr}.controls{grid-template-columns:1fr 1fr}.ctx .tile{display:block}.tabs button{padding:8px 4px;font-size:14px}}
+@media print{@page{size:letter;margin:.5in}body{background:#fff;font-size:11pt}.mast,nav,footer,.no-print,main>section:not(#reports),#reports>.tabs,#reports>.lede,#reports>h2,#reports>.eyebrow,dialog{display:none!important}.panel{border:0;padding:0;margin:0}.zoom{display:none}.fig{break-inside:avoid}.fig svg{max-height:125pt}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+
+.bring{display:grid;grid-template-columns:150px 1fr;gap:14px;align-items:center;background:#fff;border:1px solid var(--line);border-left:4px solid var(--red);border-radius:10px;padding:12px 16px;margin:14px 0 0}
+.bring-h{display:flex;flex-direction:column;gap:2px}.bring-h b{font-size:16px}.bring-h a{font-size:12.5px}
+.bring-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.bring-g p{font-size:14px;color:var(--muted);line-height:1.3}.bring-g strong{display:block;font-size:22px;color:var(--dark);line-height:1.15;margin-bottom:2px}
+.boundary{border-left:4px solid var(--blue);background:#f2f6f8;border-radius:0 8px 8px 0;padding:10px 14px;margin-top:12px;max-width:95ch}
+.boundary .lab{font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;font-weight:700;color:#2f5566;margin-bottom:3px}.boundary p{font-size:14.5px}
+@media(max-width:760px){.ctx strong{display:block}.bring{grid-template-columns:1fr;gap:8px}.bring-g{grid-template-columns:1fr;gap:6px}.bring-g strong{display:inline;font-size:17px;margin-right:6px}}
+footer{padding:12px 0 28px;font-size:13px;color:var(--muted)}
+@media(max-width:980px){.controls{grid-template-columns:repeat(3,minmax(0,1fr))}.g4{grid-template-columns:repeat(2,minmax(0,1fr))}.cov-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){.wrap{padding:0 14px}.panel{padding:16px}.g3,.g2,.figs,.rbody,.split,.cov-grid{grid-template-columns:1fr}.controls{grid-template-columns:1fr 1fr}.ctx .tile{display:block}.tabs button{padding:8px 4px;font-size:14px}}
+@media print{@page{size:letter;margin:.5in}body{background:#fff;font-size:11pt}.mast,nav,footer,.no-print,main>section:not(#reports),#reports>.tabs,#reports>.lede,#reports>h2,#reports>.eyebrow,dialog{display:none!important}.panel{border:0;padding:0;margin:0}.zoom{display:none}.fig{break-inside:avoid}.fig svg{max-height:125pt}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+
+.bring{display:grid;grid-template-columns:150px 1fr;gap:14px;align-items:center;background:#fff;border:1px solid var(--line);border-left:4px solid var(--red);border-radius:10px;padding:12px 16px;margin:14px 0 0}
+.bring-h{display:flex;flex-direction:column;gap:2px}.bring-h b{font-size:16px}.bring-h a{font-size:12.5px}
+.bring-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.bring-g p{font-size:14px;color:var(--muted);line-height:1.3}.bring-g strong{display:block;font-size:22px;color:var(--dark);line-height:1.15;margin-bottom:2px}
+.boundary{border-left:4px solid var(--blue);background:#f2f6f8;border-radius:0 8px 8px 0;padding:10px 14px;margin-top:12px;max-width:95ch}
+.boundary .lab{font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;font-weight:700;color:#2f5566;margin-bottom:3px}.boundary p{font-size:14.5px}
+@media(max-width:760px){.ctx strong{display:block}.bring{grid-template-columns:1fr;gap:8px}.bring-g{grid-template-columns:1fr;gap:6px}.bring-g strong{display:inline;font-size:17px;margin-right:6px}}
+footer{padding:12px 0 28px;font-size:13px;color:var(--muted)}
+@media(max-width:980px){.controls{grid-template-columns:repeat(3,minmax(0,1fr))}.g4{grid-template-columns:repeat(2,minmax(0,1fr))}.cov-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){.wrap{padding:0 14px}.panel{padding:16px}.g3,.g2,.figs,.rbody,.split,.cov-grid{grid-template-columns:1fr}.controls{grid-template-columns:1fr 1fr}.ctx .tile{display:block}.tabs button{padding:8px 4px;font-size:14px}}
+@media print{@page{size:letter;margin:.5in}body{background:#fff;font-size:11pt}.mast,nav,footer,.no-print,main>section:not(#reports),#reports>.tabs,#reports>.lede,#reports>h2,#reports>.eyebrow,dialog{display:none!important}.panel{border:0;padding:0;margin:0}.zoom{display:none}.fig{break-inside:avoid}.fig svg{max-height:125pt}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+
+.bring{display:grid;grid-template-columns:150px 1fr;gap:14px;align-items:center;background:#fff;border:1px solid var(--line);border-left:4px solid var(--red);border-radius:10px;padding:12px 16px;margin:14px 0 0}
+.bring-h{display:flex;flex-direction:column;gap:2px}.bring-h b{font-size:16px}.bring-h a{font-size:12.5px}
+.bring-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.bring-g p{font-size:14px;color:var(--muted);line-height:1.3}.bring-g strong{display:block;font-size:22px;color:var(--dark);line-height:1.15;margin-bottom:2px}
+.boundary{border-left:4px solid var(--blue);background:#f2f6f8;border-radius:0 8px 8px 0;padding:10px 14px;margin-top:12px;max-width:95ch}
+.boundary .lab{font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;font-weight:700;color:#2f5566;margin-bottom:3px}.boundary p{font-size:14.5px}
+.sdf-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:8px}
+.sdf-cell{border:1px solid #dce2e5;border-radius:8px;padding:9px 11px;background:#fff;min-width:0}.sdf-cell svg{display:block;width:100%;height:auto;margin:4px auto;font-family:Cambria,Georgia,serif}
+.sdf-top{display:flex;justify-content:space-between;gap:8px;font-size:14px}.sdf-meta{font-size:12.5px;color:var(--muted);margin-top:2px}
+nav .ni{position:relative;flex:none}
+nav .ni>button{border:0;background:none;padding:8px 11px;border-radius:5px;white-space:nowrap;font-size:14px;cursor:pointer}
+nav .ni>button:hover,nav .ni>button[aria-current=true],nav .ni:focus-within>button{background:#f8eeee;color:var(--dark)}
+nav .ni>button .car{font-size:10px;margin-left:4px;color:#8a97a0}
+nav .sub{display:none;position:absolute;left:0;top:100%;min-width:230px;background:#fff;border:1px solid var(--line);border-top:3px solid var(--red);border-radius:0 0 8px 8px;box-shadow:0 12px 28px #1c2b3a22;padding:6px;z-index:20}
+nav .sub button{display:block;width:100%;text-align:left;border:0;background:none;padding:7px 10px;border-radius:5px;font-size:13.5px;cursor:pointer;white-space:nowrap}
+nav .sub button:hover,nav .sub button:focus-visible{background:#f4f6f7;color:var(--dark)}
+nav .fi-btn{border:1px solid #bcc7cd!important;background:#fff!important;font-weight:700}
+@media(hover:hover) and (min-width:900px){nav .wrap{overflow:visible}nav .ni:hover .sub,nav .ni:focus-within .sub{display:block}nav .ni:nth-last-child(-n+3) .sub{left:auto;right:0}}
+main [id]{scroll-margin-top:72px}
+.fidx{width:min(980px,calc(100% - 24px))}
+.fidx-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.fidx-grid section{border:1px solid var(--line);border-top:3px solid var(--blue);border-radius:8px;padding:10px 12px;margin:0}
+.fidx-grid section:nth-child(3n+2){border-top-color:var(--red)}.fidx-grid section:nth-child(3n){border-top-color:var(--gold)}
+.fidx-grid h3{font-size:16px;margin:0 0 4px}.fidx-grid h3 button{border:0;background:none;padding:0;font:inherit;font-weight:700;color:var(--ink);cursor:pointer;text-align:left}
+.fidx-grid ul{list-style:none;margin:0;padding:0}.fidx-grid li button{border:0;background:none;padding:4px 0;font-size:14px;color:#294f60;text-decoration:underline;text-underline-offset:2px;cursor:pointer;text-align:left}
+@media(max-width:760px){.ctx strong{display:block}.bring{grid-template-columns:1fr;gap:8px}.bring-g{grid-template-columns:1fr;gap:6px}.bring-g strong{display:inline;font-size:17px;margin-right:6px}.fidx-grid,.sdf-grid{grid-template-columns:1fr}}
+
+.h3s{font-size:18px;margin:24px 0 4px;scroll-margin-top:70px}
+.tabs.wrapt{flex-wrap:wrap}.tabs.wrapt button{flex:1 1 auto}
+table.raci th.rc,table.raci td.rc{text-align:center;min-width:76px}
+table.raci td.cad,td.cad{font-size:13px;color:var(--muted)}
+.rc span{display:inline-block;min-width:26px;padding:1px 7px;border-radius:10px;font-weight:700;font-size:12.5px;line-height:1.5}
+.rc-R{background:#eaf0f3;color:#2f5566;border:1px solid #c3d2da}.rc-A{background:#a51c30;color:#fff}.rc-C{background:#faf1e2;color:#7a5a20;border:1px solid #e2cfa6}.rc-I{background:#f1f3f4;color:#55636e;border:1px solid #dde3e6}.rc-n{color:#b7c1c6}
+.rc small{display:block;font-size:11px;color:var(--muted);line-height:1.25;margin-top:3px}
+table.raci.dim td.rc:not(.hl),table.raci.dim th.rc:not(.hl){opacity:.25}
+table.raci th.rc.hl{background:#f6dfe3}
+.tk-r strong{color:var(--red)}.tk-a strong{color:var(--gold)}.tk-g strong{color:var(--green)}
+.tk-r{border-top:4px solid var(--red)!important}.tk-a{border-top:4px solid var(--gold)!important}.tk-g{border-top:4px solid var(--green)!important}
+details.rules{margin-top:10px;border:1px solid var(--line);border-radius:8px;background:#fff}
+details.rules summary{cursor:pointer;padding:10px 14px;font-weight:700}
+details.rules .scroll{margin:0 12px 12px}
+ol.esc{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;list-style:none;padding:0;margin:8px 0 0}
+ol.esc li{background:#fff;border:1px solid var(--line);border-top:4px solid var(--c);border-radius:8px;padding:10px 12px;font-size:14px}
+ol.esc li b{display:block;color:var(--c);margin-bottom:3px}
+.change{margin-top:12px}.change ul{margin:4px 0 0;padding-left:18px}.change li{margin:3px 0}
+@media (max-width:760px){ol.esc{grid-template-columns:1fr}}
+@media (max-width:760px){#tkpi{grid-template-columns:repeat(3,1fr);gap:6px}#tkpi .tile{padding:8px}#tkpi strong{font-size:24px}#tkpi small{display:none}#tkpi .lab{font-size:10px}}
+.calgrid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:16px;align-items:start;margin-top:10px}
+.fig svg.wheel{max-height:none;max-width:500px}
+.wheel .wl{font-size:11px;fill:#55636e;font-weight:700}.wheel .wm{font-size:14px;font-weight:700;fill:#55636e}.wheel .wm.on{fill:#a51c30}
+.wheel .wc{font-size:24px;font-weight:700;fill:#22303a}.wheel .wa{font-size:10.5px;fill:#55636e}
+.wheel path[data-cal]:hover{opacity:.75}
+.mstrip{display:grid;grid-template-columns:repeat(12,1fr);gap:3px;align-items:end;background:#f1f3f4;border:1px solid var(--line);border-radius:8px;padding:5px}
+.mstrip button{border:0;background:none;border-radius:5px;padding:4px 0;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:12px}
+.mstrip button i{display:block;width:10px;background:#9fb3bd;border-radius:2px 2px 0 0}.mstrip button.heavy i{background:var(--red)}
+.mstrip button b{font-size:11px;color:var(--muted)}.mstrip button[aria-pressed=true]{background:var(--dark);color:#fff}.mstrip button[aria-pressed=true] b{color:#fff}
+.mhead{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:12px}
+.mlist{list-style:none;padding:0;margin:4px 0 0}.mlist li{padding:7px 0;border-bottom:1px solid var(--line);font-size:14.5px}.mlist li small{display:block;color:var(--muted);font-size:12.5px;margin-top:2px}
+@media (max-width:900px){.calgrid{grid-template-columns:1fr}}
+</style>
+<style id="nf-css">html,body{scroll-behavior:auto!important}
+main{transition:opacity .16s ease}
+html.nf-out main{opacity:0}
+@media(prefers-reduced-motion:reduce){main{transition:none}}
+</style></head>
+<body><script id="nf-js">/* Section changes: quick fade-out, jump, fade-in. Never an animated scroll. */
+(function(){
+'use strict';
+var D=document,H=D.documentElement;
+if(window.__navfade)return;window.__navfade=1;
+var inst=function(o){return o&&typeof o==='object'?Object.assign({},o,{behavior:'instant'}):o};
+var ws=window.scrollTo.bind(window),wb=window.scrollBy.bind(window);
+window.scrollTo=function(a,b){return typeof a==='object'?ws(inst(a)):ws(a,b)};window.scroll=window.scrollTo;
+window.scrollBy=function(a,b){return typeof a==='object'?wb(inst(a)):wb(a,b)};
+var siv=Element.prototype.scrollIntoView;Element.prototype.scrollIntoView=function(a){return siv.call(this,typeof a==='object'?inst(a):a)};
+['scrollTo','scroll','scrollBy'].forEach(function(k){var f=Element.prototype[k];if(f)Element.prototype[k]=function(a,b){return typeof a==='object'?f.call(this,inst(a)):f.call(this,a,b)}});
+var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+var main=function(){return D.querySelector('main')};
+function isNav(t){
+ if(t.matches('a.skip,[aria-haspopup="dialog"],[data-info],[data-def],[download],[target]'))return false;
+ if(t.tagName==='A'){var h=t.getAttribute('href')||'';if(h.charAt(0)!=='#'||h.length<2)return false;var g=D.getElementById(decodeURIComponent(h.slice(1)));return !!g&&!g.closest('dialog')}
+ if(t.matches('[onclick*="jump("],[onclick*="openArea("],[onclick^="go("]'))return true;
+ if(t.closest('dialog'))return t.matches('[data-go]:not([data-go*="#"])');
+ if(t.matches('[data-go]'))return t.getAttribute('data-go').indexOf('#')<0;
+ if(t.matches('[data-open^="go:"]'))return true;
+ var m=main();if(m&&m.contains(t))return false;
+ if(t.getAttribute('aria-selected')==='true')return false;
+ return t.matches('[role=tab],.tab,[aria-controls],button[class*="nav"],[class*="nav"] button,button[id*="Nav"]');
+}
+var busy=false;
+window.addEventListener('click',function(e){
+ if(e.__nf||busy||e.defaultPrevented||e.button>0||e.metaKey||e.ctrlKey||e.shiftKey)return;
+ var t=e.target.closest&&e.target.closest('a,button,[role=tab],[data-go],[data-open]');if(!t||!isNav(t))return;
+ var m=main();if(!m||reduce)return;
+ e.preventDefault();e.stopImmediatePropagation();busy=true;H.classList.add('nf-out');
+ setTimeout(function(){var ev=new MouseEvent('click',{bubbles:true,cancelable:true,view:window});ev.__nf=1;t.dispatchEvent(ev);
+  requestAnimationFrame(function(){requestAnimationFrame(function(){H.classList.remove('nf-out');busy=false})})},150);
+ setTimeout(function(){H.classList.remove('nf-out');busy=false},900);
+},true);
+})();
+</script>
+<header class="mast"><div class="wrap">
+<div>
+<p class="eyebrow">Independent candidate work sample · MIT Job 26238</p>
+<h1>McGovern Institute Administration and Finance</h1>
+<p class="sub">Director of Administration and Finance · Briefing for the Faculty Director</p>
+<p class="mission">Built around the Institute’s mission “to understand the brain and to apply that knowledge to improve human health and well-being.” <a href="https://mcgovern.mit.edu" target="_blank" rel="noopener">McGovern Institute</a></p>
+</div>
+<div class="mast-links"><a class="primary" href="#reports" onclick="go('reports');return false">Leadership reports</a><a href="sample-leadership-reports.pdf">Report pack (PDF)</a><a href="career-profile.html">Career profile</a><a href="mailto:sawatdee@me.com">sawatdee@me.com</a></div>
+</div></header>
+<nav aria-label="Sections"><div class="wrap" id="navwrap"></div></nav>
+<main class="wrap">
+<aside class="bring no-print" aria-label="What I bring"><div class="bring-h"><b>What I bring</b><a href="career-profile.html">Evidence in career profile</a></div><div class="bring-g"><p><strong>15-source</strong>FAS reporting blueprint</p><p><strong>50+</strong>chairs and deans supported</p><p><strong>300 to 400 → under 100</strong>ad hoc requests reduced</p></div></aside>
+
+<section class="panel ctx no-print" id="context">
+<p class="eyebrow">Published context</p>
+<h2>One institute, 22 labs, several centers, one administrative team</h2>
+<div class="grid g3" style="margin-top:10px">
+<div class="tile"><strong>22</strong>labs led by faculty with appointments in MIT departments</div>
+<div class="tile"><strong>4 centers</strong>Martinos Imaging Center, Poitras Center, RareNet and the six-unit Yang Tan Collective</div>
+<div class="tile"><strong>2026–2028</strong>Momentum moves MIT from SAP to Oracle Cloud for finance, HR, payroll and post-award</div>
+</div>
+<div class="boundary"><p class="lab">Working across MIT</p><p>The Institute sits under the Office of the Provost, works with the School of Science Dean’s office, and shares its building with the Department of Brain and Cognitive Sciences. The director makes that structure work through clear owners, shared calendars and early conversations with central offices.</p></div>
+<div class="boundary change"><p class="lab">What is changing, and what it means for this role</p><ul>
+<li><b>Budget pressure.</b> MIT reported federal research awards down more than 20% and campus research down 10% in May 2026, and an 8% endowment tax from 2027 worth about 10% of the central budget. Forecasts need stress tests and early trade-offs.</li>
+<li><b>Momentum.</b> Implementation runs March 2026 to July 2028, with a new budgeting tool for FY2028 in fall 2027. Units are asked for subject experts, data cleanup and training, with administrators as local points of contact.</li>
+<li><b>Growing programs.</b> Fifty Poitras two-year fellowships, five a year for a decade, with the next window in May 2027. RareNet launched in October 2025. A new faculty member joined in January 2026.</li></ul></div>
+<p class="source">Lab count, building and centers from the McGovern Institute website. Budget figures from MIT’s president. Momentum dates from MIT’s Business and Digital Transformation Office. Founding year from the Institute’s 25th anniversary page. Reporting line from MIT posting 26238 (checked Nov 28, 2026). Everything below this panel is a synthetic scenario. Labs are labeled Lab A to Lab V, not real labs.</p>
+</section>
+
+<section class="panel" id="reports">
+<p class="eyebrow">Leadership reporting rhythm</p>
+<h2>What the Faculty Director needs to see, and how often</h2>
+<p class="lede">Four sample reports, from the weekly operations brief to the annual operating plan. Each ends with the decision it asks for.</p>
+<div class="tabs" id="rtabs" role="group" aria-label="Report cadence"></div>
+<article class="report" id="report" aria-live="polite"></article>
+</section>
+
+<section class="panel no-print" id="finance">
+<p class="eyebrow">Financial management</p>
+<h2>Operating budget and year-end forecast, by fund</h2>
+<p class="lede">Each fund group is forecast separately to June and restricted funds are never pooled. Center endowment income covers the Yang Tan and Poitras centers, and current-use gifts include RareNet. Test the plan against a cost shock and a cut to the Institute allocation.</p>
+<span class="flag">SYNTHETIC SCENARIO · NOT MIT ACTUALS</span>
+<div class="controls" id="fctl"></div>
+<div class="scroll" id="sub-ledger"><table><thead><tr><th>Fund</th><th class="n">Budget $K</th><th class="n">Spent $K</th><th class="n">Committed $K</th><th class="n">Forecast $K</th><th class="n">Year-end $K</th></tr></thead><tbody id="ftable"></tbody></table></div>
+<h3 id="sub-sdf" style="font-size:17px;margin-top:14px">Spend-down forecast · July to June</h3>
+<p class="source" style="margin-top:2px">Actual spending through October, then commitments and the uncommitted forecast over eight months. Band and chance of overspend assume the uncommitted forecast varies by ±15%.</p>
+<div class="sdf-grid" id="sdf"></div>
+<div class="call" id="sub-trade"><p class="lab">Trade-off for the Faculty Director · proposed</p><p id="ftrade"></p></div>
+</section>
+
+<section class="panel no-print" id="research">
+<p class="eyebrow">Research administration and student funding</p>
+<h2>Sponsored awards · burn rate and closeouts</h2>
+<p class="lede">With the Assistant Director for Research Administration, every award is checked monthly for pace of spending against time elapsed, so surprises show up early.</p>
+<span class="flag">SYNTHETIC SCENARIO · NOT MIT ACTUALS</span>
+<div class="split">
+<figure class="fig" id="bfig"></figure>
+<figure class="fig" id="mixfig"></figure>
+</div>
+<div class="scroll" id="sub-awards" style="margin-top:12px"><table><thead><tr><th>Award</th><th>Sponsor type</th><th class="n">Time elapsed</th><th class="n">Spent</th><th>Flag</th><th>Next step</th></tr></thead><tbody id="atable"></tbody></table></div>
+</section>
+
+<section class="panel no-print" id="people">
+<p class="eyebrow">Personnel management</p>
+<h2>Staffing, workload and development</h2>
+<p class="lede">The headquarters team is sized and trained for the work it carries. Workload is checked against capacity each quarter, before anyone burns out or a role goes uncovered.</p>
+<span class="flag">SYNTHETIC SCENARIO · NOT MIT ACTUALS</span>
+<div class="controls" id="pctl"></div>
+<div class="split">
+<figure class="fig" id="pfig"></figure>
+<div class="tile" id="sub-dev"><h3 style="font-size:17px">Development and belonging</h3><ul class="steps"><li>A written development plan for each person, reviewed twice a year.</li><li>One stretch assignment a year, and rotation of visible work such as presenting to faculty.</li><li>Clear, written criteria for roles, promotion and recognition.</li><li>Monthly all-staff meeting, plus one-to-ones every two weeks.</li><li>Staff perspectives on equity and belonging brought to the leadership team each quarter.</li></ul></div>
+</div>
+<div class="scroll" id="sub-hiring" style="margin-top:12px"><table><thead><tr><th>Open role</th><th>Team</th><th>Stage</th><th class="n">Days open</th><th>Next step</th></tr></thead><tbody id="htable"></tbody></table></div>
+</section>
+
+<section class="panel no-print" id="space">
+<p class="eyebrow">Physical space and safety</p>
+<h2>Building 46 · space audit and safety follow-up</h2>
+<p class="lede">Space is assigned on evidence, and long-term needs are raised with the Faculty Director early enough to take to the Dean and Provost.</p>
+<span class="flag">SYNTHETIC SCENARIO · NOT MIT ACTUALS</span>
+<div class="split">
+<figure class="fig" id="sfig"></figure>
+<figure class="fig" id="efig"></figure>
+</div>
+<div class="call" id="sub-longterm"><p class="lab">Long-term space need · proposed</p><p id="sneed"></p></div>
+</section>
+
+<section class="panel no-print" id="events">
+<p class="eyebrow">Events management</p>
+<h2>Events calendar and resource allocation</h2>
+<p class="lede">One shared calendar for the events coordinator, development officer and communications, so staff time and budget are planned, not discovered.</p>
+<span class="flag">SYNTHETIC SCENARIO · NOT MIT ACTUALS</span>
+<div class="split">
+<figure class="fig" id="vfig"></figure>
+<div class="scroll" id="sub-calendar"><table><thead><tr><th>Month</th><th>Event</th><th>Lead</th><th class="n">Staff h</th><th class="n">Budget $K</th></tr></thead><tbody id="vtable2"></tbody></table></div>
+</div>
+</section>
+
+<section class="panel no-print" id="compliance">
+<p class="eyebrow">Compliance and change</p>
+<h2>Policies, mandatory training and system change</h2>
+<p class="lede">Compliance is tracked as a calendar, not a scramble. New MIT policies and systems are triaged, explained to the people affected, and supported through go-live.</p>
+<span class="flag">SYNTHETIC SCENARIO · NOT MIT ACTUALS</span>
+<div class="split">
+<figure class="fig" id="tfig2"></figure>
+<div class="tile" id="sub-triage"><h3 style="font-size:17px">Policy and system triage</h3><ol class="steps"><li>Read the change and name who it affects.</li><li>Confirm the requirement with the MIT office that owns it.</li><li>Brief faculty and staff in plain language, with a date.</li><li>Train before go-live, and keep a short help page.</li><li>Check two weeks later what still needs fixing.</li></ol></div>
+</div>
+<div class="scroll" id="sub-cal" style="margin-top:12px"><table><thead><tr><th>Requirement</th><th>Owner at MIT</th><th>Who it affects</th><th>When</th><th>Status</th></tr></thead><tbody id="ctable"></tbody></table></div>
+</section>
+
+<section class="panel no-print" id="calendar">
+<p class="eyebrow">Annual operating calendar</p>
+<h2>One year, every unit, planned ahead</h2>
+<p class="lede">MIT deadlines and the Institute’s own work on one wheel, so the busy months are visible before they arrive. Open any month for the detail, what to start preparing, and who owns it.</p>
+<span class="flag">SYNTHETIC SCENARIO · NOT MIT ACTUALS</span>
+<div class="calgrid"><figure class="fig" id="wheelfig"></figure>
+<div id="sub-month"><div class="mstrip" id="mstrip" role="group" aria-label="Months, with number of activities"></div><div id="mbody" aria-live="polite"></div>
+<div class="row" style="margin-top:12px"><button id="icsbtn" class="btn" type="button">Add FY27 to Outlook or Google Calendar (.ics)</button></div></div></div>
+<h3 id="sub-next" class="h3s">Next 90 days</h3>
+<p class="source" id="nextnote" style="margin:0 0 6px"></p>
+<div class="scroll"><table><thead><tr><th>Date</th><th>What happens</th><th>Activity</th><th>Area</th><th>Owner</th><th>Set by</th></tr></thead><tbody id="nextlist"></tbody></table></div>
+<h3 id="sub-how" class="h3s">How it is handled today, and how to improve it</h3>
+<div class="split">
+<div class="tile"><p class="lab">What MIT publishes today</p><ul class="steps">
+<li>A budget letter from the Provost and EVPT in October, with submissions in NIMBUS due the last business day of February.</li>
+<li>A fiscal year-end closing schedule each June, and a payroll cutoff schedule that includes quarterly salary certification.</li>
+<li>Annual review schedules that differ by staff category, from October for sponsored research staff to June for administrative staff.</li>
+<li>A summer space evaluation that drives indirect cost recovery, and rolling outside-activity disclosures in MyCOI-OPA+.</li>
+<li>Sponsor and research administration deadlines, and Momentum milestones from BDTO.</li></ul>
+<p class="source" style="margin-top:6px">Each comes from a different office, so every unit merges them itself.</p></div>
+<div class="tile"><p class="lab">What this calendar adds</p><ul class="steps">
+<li>One view of all eight areas, with MIT dates and Institute dates together.</li>
+<li>An owner for every item, taken from the RACI.</li>
+<li>Lead times, so work starts on time. The budget build starts twelve weeks before NIMBUS, the symposium sixteen weeks out, the Scolnick Prize twenty.</li>
+<li>Load by month, so the heaviest months get cover planned early.</li>
+<li>Items enter the tracker ten days before they are due, under the same alert rules.</li>
+<li>A calendar file anyone can subscribe to, refreshed when MIT publishes new dates, and rebuilt when Momentum replaces NIMBUS in fall 2027.</li></ul></div>
+</div>
+<p class="source">I could not see the Institute’s internal calendars, so this assumes central schedules are merged by hand today. MIT and sponsor timing comes from published VPF, HR, VPR and BDTO pages. Institute dates are a proposed pattern.</p>
+</section>
+
+<section class="panel no-print" id="controls">
+<p class="eyebrow">Controls, risks and alerts</p>
+<h2>Who owns what, what could go wrong, and what needs attention now</h2>
+<p class="lede">One RACI for the recurring processes, one risk register reviewed monthly, and one tracker whose flags come from written rules. Cadences follow common practice for MIT directors of administration and finance, including monthly salary review, quarterly payroll certification and control review, and an annual budget.</p>
+<span class="flag">SYNTHETIC SCENARIO · NOT MIT ACTUALS</span>
+<h3 id="sub-raci" class="h3s">RACI · who does what</h3>
+<div class="tabs wrapt" id="racictl" role="group" aria-label="Highlight a role"></div>
+<p class="source" id="racinote" style="margin:0 0 6px"></p>
+<div class="scroll"><table class="raci"><thead id="racihead"></thead><tbody id="racibody"></tbody></table></div>
+<p class="source">R does the work. A owns the outcome, one per process. C is consulted before a decision, I is informed after. Central MIT offices are named in their column.</p>
+<h3 id="sub-risk" class="h3s">Risk register</h3>
+<div class="split"><figure class="fig" id="rheat"></figure><div class="tile" id="rsum"></div></div>
+<div class="scroll" style="margin-top:12px"><table><thead><tr><th>ID</th><th>Risk</th><th>Owner</th><th class="n">Score</th><th>Early warning</th><th>Response</th><th>Trend</th></tr></thead><tbody id="rtable"></tbody></table></div>
+<h3 id="sub-track" class="h3s">Tracker and alert rules</h3>
+<p class="source" style="margin:0 0 6px">As of 21 November 2026. Fund, award and workload flags update live when you change the finance and people controls above.</p>
+<div class="grid g3" id="tkpi"></div>
+<div class="tabs" id="tfilt" role="group" aria-label="Filter by flag"></div>
+<div class="scroll"><table><thead><tr><th>Item</th><th>Area</th><th>Owner</th><th>Now</th><th>Rule</th><th>Flag</th><th>Who hears</th></tr></thead><tbody id="ttable"></tbody></table></div>
+<details class="rules"><summary>The 14 alert rules</summary><div class="scroll"><table><thead><tr><th>Rule</th><th>Condition</th><th>Flag</th><th>Alerted</th></tr></thead><tbody id="arules"></tbody></table></div></details>
+<h3 id="sub-esc" class="h3s">Escalation path</h3>
+<ol class="esc">
+<li style="--c:#35644e"><b>Green</b>The owner keeps it on track, logged in the tracker with a due date.</li>
+<li style="--c:#9a7037"><b>Amber</b>The Director reviews it at the weekly headquarters meeting and the owner sets a fix date.</li>
+<li style="--c:#a51c30"><b>Red</b>Named in the Faculty Director’s weekly brief with a clear ask.</li>
+<li style="--c:#751426"><b>Red for 30 days, or risk score 20</b>The Faculty Director raises it with the School of Science Dean’s office or the Provost’s Office.</li>
+</ol>
+</section>
+
+<section class="panel no-print plan" id="plan">
+<p class="eyebrow">First 90 days</p>
+<h2>Listen, baseline, then a first operating plan</h2>
+<div class="grid g3" style="margin-top:10px">
+<div class="tile" id="sub-d30"><p class="eyebrow">Days 1 to 30</p><h3>Listen and learn</h3><ul class="steps"><li>Meet the Faculty Director, each faculty member and every headquarters staff member.</li><li>Learn the budget, fund terms, sponsored portfolio and space map.</li><li>Meet the School of Science Dean’s office and central finance, HR and EHS partners, and the Momentum team.</li></ul></div>
+<div class="tile" id="sub-d60"><p class="eyebrow">Days 31 to 60</p><h3>Baseline</h3><ul class="steps"><li>Agree a monthly financial report and a fund-level forecast with the Faculty Director.</li><li>Map staff workload, open roles and training gaps.</li><li>Complete a space walk-through and the safety follow-up list.</li><li>Agree the RACI and score the risk register with each owner.</li></ul></div>
+<div class="tile" id="sub-d90"><p class="eyebrow">Days 61 to 90</p><h3>First plan</h3><ul class="steps"><li>Present the FY27 forecast and trade-offs.</li><li>Agree staffing priorities and development plans.</li><li>Publish one operating calendar for every unit, with owners and lead times.</li><li>Set a Momentum readiness plan with cleanup and training dates.</li></ul></div>
+</div>
+</section>
+
+<section class="panel no-print" id="coverage">
+<p class="eyebrow">Job 26238 · responsibility map</p>
+<h2>Every part of the posting, and where to see it</h2>
+<div class="cov-grid" id="covgrid"></div>
+</section>
+
+<section class="panel no-print" id="sources">
+<p class="eyebrow">Evidence before claims</p>
+<h2>Sources and assumptions</h2>
+<ul class="steps" id="sub-src">
+<li><a href="https://careers.peopleclick.com/careerscp/client_mit/external/jobDetails/jobDetail.html?jobPostId=35191&amp;localeCode=en-us" target="_blank" rel="noopener">MIT Job 26238 · Director, Administration and Finance, McGovern Institute</a> and the full job description</li>
+<li><a href="https://mcgovern.mit.edu" target="_blank" rel="noopener">McGovern Institute for Brain Research</a> · mission, labs and location</li>
+<li><a href="https://mcgovern.mit.edu/25-2" target="_blank" rel="noopener">Celebrating 25 years</a> · founding in 2000</li>
+<li><a href="https://mcgovern.mit.edu/centers/" target="_blank" rel="noopener">McGovern Institute centers</a> and <a href="https://yangtan.mit.edu/?p=3232" target="_blank" rel="noopener">Yang Tan Collective</a> · centers administered by the Institute</li>
+<li><a href="https://news.mit.edu/2026/poitras-center-to-fuel-early-careers-50-young-scientists-psychiatric-disorders-research-0922" target="_blank" rel="noopener">Poitras Center fellowships</a> (September 2026) and <a href="https://news.mit.edu/2025/new-mit-initiative-seeks-transform-rare-brain-disorders-research-1014" target="_blank" rel="noopener">RareNet</a> (October 2025)</li>
+<li><a href="https://bdto.mit.edu/momentum/faqs" target="_blank" rel="noopener">Momentum FAQs</a> · MIT Business and Digital Transformation Office</li>
+<li><a href="https://president.mit.edu/writing-speeches/video-transcript-message-president-kornbluth-about-funding-and-talent-pipeline" target="_blank" rel="noopener">MIT president on funding</a> (May 2026) and <a href="https://www.mit.edu/stand-up-for-mit" target="_blank" rel="noopener">the endowment tax</a></li>
+<li>MIT schedules used for the calendar · <a href="https://vpf.mit.edu/submit-a-budget" target="_blank" rel="noopener">budget submission</a>, <a href="https://vpf.mit.edu/fy-closing-resources" target="_blank" rel="noopener">fiscal year-end close</a>, <a href="https://vpf.mit.edu/payroll" target="_blank" rel="noopener">payroll calendars and salary certification</a>, <a href="https://hr.mit.edu/performance/reviews/schedule" target="_blank" rel="noopener">HR review schedule</a>, <a href="https://coi.mit.edu" target="_blank" rel="noopener">MyCOI-OPA+</a></li>
+<li>Comparable MIT director of administration and finance descriptions, used for cadences and controls · <a href="https://shass.mit.edu/files/shass/cimg/position_description_DAF_2023.pdf" target="_blank" rel="noopener">Center for International Studies</a>, <a href="https://dusp.mit.edu/sites/default/files/2023-12/dusp_daf_0.pdf" target="_blank" rel="noopener">Urban Studies and Planning</a>, <a href="https://computing.mit.edu/director-administration-and-finance" target="_blank" rel="noopener">LIDS</a></li>
+</ul>
+<p class="source">All budgets, awards, staff, space, events, compliance, RACI, risk and tracker figures are synthetic and illustrative. Thresholds and rules are proposals, not MIT policy. No internal MIT data or system access was used.</p>
+</section>
+</main>
+<footer class="wrap">Independent candidate work sample · Director of Administration and Finance, McGovern Institute for Brain Research · MIT Job 26238 · not an official MIT system</footer>
+<dialog id="fidx" aria-labelledby="fidx-t" class="fidx"><div class="row" style="justify-content:space-between"><h2 id="fidx-t" style="font-size:22px">Full index</h2><button class="btn" onclick="document.getElementById('fidx').close()">Close</button></div><p class="source" style="margin:2px 0 10px">Every section and sub-section. Select one to go there.</p><div class="fidx-grid" id="fidx-grid"></div></dialog>
+<dialog id="zd" aria-labelledby="zt"><div class="row" style="justify-content:space-between"><h2 id="zt" style="font-size:20px"></h2><button class="btn" onclick="document.getElementById('zd').close()">Close</button></div><span class="flag">SYNTHETIC SCENARIO · NOT MIT ACTUALS</span><div id="zb"></div></dialog>
+
+<script>
+const $=id=>document.getElementById(id);
+const B='#416b7d',R='#a51c30',G='#9a7037',GR='#35644e',M='#55636e',L='#d9e0e3';
+const k$=n=>(n<0?'−':'')+'$'+Math.abs(Math.round(n)).toLocaleString()+'K';
+function go(id){const fd=$('fidx');if(fd&&fd.open)fd.close();const el=$(id);if(!el)return;let p=el.parentElement;while(p){if(p.tagName==='DETAILS')p.open=true;p=p.parentElement}el.scrollIntoView({block:'start'})}
+function fig(title,svg,cap,more){return `<div class="fig-h"><b>${title}</b><button type="button" class="zoom no-print" aria-haspopup="dialog">Enlarge</button></div>${svg}<figcaption>${cap}</figcaption><template>${more||''}</template>`}
+function figWrap(title,svg,cap,more){return `<figure class="fig">${fig(title,svg,cap,more)}</figure>`}
+/* ---------- chart helpers ---------- */
+function hbars(rows,{max,unit='',w=440,x0=150,color=B,ref}={}){const rh=26,H=rows.length*rh+(ref?26:12),mx=max||Math.max(...rows.map(r=>r[1]),ref?ref.v:0),ww=w-x0-78,x=v=>x0+v/mx*ww;
+ return `<svg viewBox="0 0 ${w} ${H}" style="max-height:${Math.max(170,Math.round(H*1.25))}px" role="img" aria-label="${rows.map(r=>r[0]+' '+r[1]+unit).join(', ')}">`+rows.map((r,i)=>{const y=6+i*rh,c=r[2]||color;return `<text x="${x0-8}" y="${y+13}" text-anchor="end" class="l">${r[0]}</text><rect x="${x0}" y="${y}" width="${Math.max(2,x(r[1])-x0)}" height="17" rx="3" fill="${c}"><title>${r[0]}: ${r[1]}${unit}</title></rect><text x="${x(r[1])+5}" y="${y+13}" class="v">${r[3]||r[1]+unit}</text>`}).join('')+(ref?`<line x1="${x(ref.v)}" x2="${x(ref.v)}" y1="2" y2="${H-18}" stroke="${G}" stroke-width="2"/><text x="${x(ref.v)}" y="${H-4}" text-anchor="middle" class="a" fill="${G}">${ref.label}</text>`:'')+'</svg>';}
+function waterfall(steps,{w=440,unit='K'}={}){/* steps: [label,value,type] type: total|down|up */let run=0;const pts=steps.map(([l,v,t])=>{let lo,hi;if(t==='total'){lo=0;hi=v;run=v}else if(t==='down'){hi=run;run-=v;lo=run}else{lo=run;run+=v;hi=run}return {l,v,t,lo,hi}});const top=Math.max(...pts.map(p=>p.hi)),H=170,y=v=>18+(1-v/top)*112,bw=Math.min(70,(w-40)/steps.length-18),gap=(w-40-bw*steps.length)/(steps.length-1||1);
+ return `<svg viewBox="0 0 ${w} ${H}" role="img" aria-label="${steps.map(s=>s[0]+' '+s[1]).join(', ')}"><line x1="20" x2="${w-10}" y1="${y(0)}" y2="${y(0)}" stroke="${L}"/>`+pts.map((p,i)=>{const x=20+i*(bw+gap),c=p.t==='total'?(i===0?'#8aa3af':'#2b4552'):p.t==='down'?R:B;const lab=(p.t==='down'?'−':p.t==='up'?'+':'')+'$'+p.v+unit;return `<rect x="${x}" y="${y(p.hi)}" width="${bw}" height="${Math.max(2,y(p.lo)-y(p.hi))}" rx="3" fill="${c}"><title>${p.l}: ${lab}</title></rect><text x="${x+bw/2}" y="${y(p.hi)-5}" text-anchor="middle" class="v">${lab}</text><text x="${x+bw/2}" y="${H-10}" text-anchor="middle" class="a">${p.l}</text>`}).join('')+'</svg>';}
+function slope(a,b,la,lb,fmt=v=>v,note=''){const w=440,H=140,x1=120,x2=320,mn=Math.min(a,b)*.85,mx=Math.max(a,b)*1.05,y=v=>110-(v-mn)/(mx-mn)*84;
+ return `<svg viewBox="0 0 ${w} ${H}" role="img" aria-label="${la} ${fmt(a)}, ${lb} ${fmt(b)}"><line x1="${x1}" x2="${x2}" y1="${y(a)}" y2="${y(b)}" stroke="${B}" stroke-width="2.5"/><circle cx="${x1}" cy="${y(a)}" r="5" fill="#8aa3af"/><circle cx="${x2}" cy="${y(b)}" r="5" fill="${B}"/><text x="${x1-10}" y="${y(a)+4}" text-anchor="end" class="v">${fmt(a)}</text><text x="${x2+10}" y="${y(b)+4}" class="v">${fmt(b)}</text><text x="${x1}" y="${H-6}" text-anchor="middle" class="a">${la}</text><text x="${x2}" y="${H-6}" text-anchor="middle" class="a">${lb}</text><text x="${(x1+x2)/2}" y="16" text-anchor="middle" class="a">${note}</text></svg>`;}
+function demandCap(qs,cap){const w=440,H=170,x0=40,ww=w-x0-20,mx=Math.max(...qs.map(q=>q[1]),...cap)*1.12,y=v=>14+(1-v/mx)*118,bw=ww/qs.length*.5;
+ return `<svg viewBox="0 0 ${w} ${H}" role="img" aria-label="Demand vs capacity hours by quarter">`+[0,.5,1].map(t=>`<line x1="${x0}" x2="${w-10}" y1="${y(mx*t/1.12)}" y2="${y(mx*t/1.12)}" stroke="${L}"/><text x="${x0-4}" y="${y(mx*t/1.12)+4}" text-anchor="end" class="a">${Math.round(mx*t/1.12)}</text>`).join('')+qs.map((q,i)=>{const cx=x0+ww/qs.length*(i+.5),over=q[1]>cap[i];return `<rect x="${cx-bw/2}" y="${y(q[1])}" width="${bw}" height="${y(0)-y(q[1])}" rx="3" fill="${over?R:B}"><title>${q[0]}: demand ${q[1]} h vs capacity ${cap[i]} h</title></rect><line x1="${cx-bw/2-8}" x2="${cx+bw/2+8}" y1="${y(cap[i])}" y2="${y(cap[i])}" stroke="${G}" stroke-width="2.5"/><text x="${cx}" y="${y(Math.max(q[1],cap[i]))-6}" text-anchor="middle" class="v">${Math.round(q[1]/cap[i]*100)}%</text><text x="${cx}" y="${H-6}" text-anchor="middle" class="a">${q[0]}</text>`}).join('')+'</svg>';}
+
+/* ---------- extra charts ---------- */
+function pctBars(rows,target){const w=440,rh=26,H=rows.length*rh+26,x0=170,ww=w-x0-56,x=v=>x0+v/100*ww;
+ return `<svg viewBox="0 0 ${w} ${H}" role="img" aria-label="${rows.map(r=>r[0]+' '+r[1]+'%').join(', ')}">`+rows.map((r,i)=>{const y=6+i*rh,c=r[1]>=target?GR:r[1]>=target-10?G:R;return `<text x="${x0-8}" y="${y+13}" text-anchor="end" class="l">${r[0]}</text><rect x="${x0}" y="${y}" width="${ww}" height="17" rx="3" fill="#eef2f4"/><rect x="${x0}" y="${y}" width="${x(r[1])-x0}" height="17" rx="3" fill="${c}"><title>${r[0]}: ${r[1]}%</title></rect><text x="${x(r[1])+5}" y="${y+13}" class="v">${r[2]||r[1]+'%'}</text>`}).join('')+`<line x1="${x(target)}" x2="${x(target)}" y1="2" y2="${H-18}" stroke="${G}" stroke-width="2"/><text x="${x(target)}" y="${H-4}" text-anchor="middle" class="a" fill="${G}">Target ${target}%</text></svg>`;}
+function burn(aw){const w=356,H=230,x0=40,y0=12,s=176,x=v=>x0+v/100*s*1.55,y=v=>y0+s-v/100*s;
+ const pts=aw.map(a=>{const f=flag(a);const c=f[0]==='Ahead of pace'?R:f[0]==='Behind pace'?G:f[0]==='Closeout'?'#2b4552':B;return `<circle cx="${x(a[2])}" cy="${y(a[3])}" r="6" fill="${c}" stroke="#fff" stroke-width="1.5"><title>${a[0]}: ${a[2]}% of time, ${a[3]}% spent · ${f[0]}</title></circle><text x="${x(a[2])+8}" y="${y(a[3])+4}" class="a">${a[0].split(' ')[1]}</text>`}).join('');
+ return `<svg viewBox="0 0 ${w} ${H}" style="max-height:250px" role="img" aria-label="Percent of award time elapsed against percent of budget spent">`+
+ `<polygon points="${x(0)},${y(15)} ${x(85)},${y(100)} ${x(100)},${y(100)} ${x(100)},${y(80)} ${x(20)},${y(0)} ${x(0)},${y(0)}" fill="#e5efe9" opacity=".8"/>`+
+ `<line x1="${x(0)}" y1="${y(0)}" x2="${x(100)}" y2="${y(100)}" stroke="${M}" stroke-dasharray="4 3"/>`+
+ `<line x1="${x0}" x2="${x(100)}" y1="${y(0)}" y2="${y(0)}" stroke="${L}"/><line x1="${x0}" x2="${x0}" y1="${y(100)}" y2="${y(0)}" stroke="${L}"/>`+
+ [0,50,100].map(t=>`<text x="${x(t)}" y="${y(0)+16}" text-anchor="middle" class="a">${t}%</text><text x="${x0-6}" y="${y(t)+4}" text-anchor="end" class="a">${t}%</text>`).join('')+
+ `<text x="${x(50)}" y="${H-4}" text-anchor="middle" class="a">Share of award period elapsed</text><text x="12" y="${y(50)}" class="a" transform="rotate(-90 12 ${y(50)})" text-anchor="middle">Share spent</text>`+pts+'</svg>';}
+/* ---------- reports ---------- */
+const RPT=[
+{n:'Weekly',t:'Operations brief',p:'17–21 November 2026',k:[['Open items','22','6 due this week'],['Hires in process','3','1 offer out'],['Safety follow-ups','2','Both with named owners']],
+ f:()=>figWrap('Open items by area',hbars([['Research administration',5],['Finance',4],['Space and safety',4],['Human resources',6],['Events',3]]),'HR carries the most open items this week.','<p>Items are logged once in the headquarters tracker with an owner and a due date. Anything older than 10 days is named in this brief until closed.</p>')+figWrap('Due in the next 10 days',hbars([['Award closeout report',3,R,'3 d'],['Seminar AV booking',4,R,'4 d'],['Space request decision',7,B,'7 d'],['Training reminders',9,B,'9 d']],{unit:' d',max:10,ref:{v:5,label:'5-day line'}}),'Two items fall inside five days.','<p>Short-dated items are confirmed with their owners on Monday so nothing reaches the Faculty Director as a surprise.</p>'),
+ rows:[['What changed','Twenty-two open items, six due this week. One offer is out for the financial assistant role.'],['Watch','An award closeout report is due in three days and needs the PI’s sign-off.'],['Ask','Approve the seminar AV booking so the events coordinator can confirm the speaker.']],
+ act:'Approve the seminar AV booking and confirm PI sign-off on the closeout report.'},
+{n:'Monthly',t:'Financial report',p:'October 2026 · four of twelve months',k:[['Spent of budget','36%','33% of the year elapsed'],['Projected year-end','+$150K','Across all funds, before shock'],['Fund short','1','Fellowship programs']],
+ f:()=>figWrap('Spent and committed by fund',hbars([['Core operating',62,B,'62%'],['Center endowments',63,B,'63%'],['Current-use gifts',61,B,'61%'],['Fellowship programs',76,R,'76%']],{max:100,unit:'%',ref:{v:33,label:'33% of year'},x0:150}),'Spent plus committed as a share of each budget.','<p>Commitments include salaries through June, which is why the bars run well ahead of the calendar line. The spend-down forecast in the finance section turns this into a year-end projection.</p>')+figWrap('Year-end bridge · all funds',waterfall([['Budget',6300,'total'],['Spent',2260,'down'],['Committed',1830,'down'],['Forecast',2060,'down'],['Left',150,'total']]),'$150K left at year end if the forecast holds.','<p>The total hides one fund short and others with room. The fund-level view matters more than the total.</p>'),
+ rows:[['Where we are','Spending is slightly ahead of the calendar, as expected with salaries committed through June.'],['Risk','Fellowship programs project about $40K short by June.'],['Room','Core operating projects a surplus that may cover the gap where fund terms allow.']],
+ act:'Decide how to cover the fellowship gap, an eligible center or sponsored line first, core operating funds only if terms allow.'},
+{n:'Quarterly',t:'People and space review',p:'Q1 FY27 · July–September 2026',k:[['Headquarters staff','16.5 FTE','3 roles open'],['Workload vs capacity','111%','All six teams over 100%'],['Space assigned per researcher','145 sq ft','Median across labs']],
+ f:()=>figWrap('Workload against capacity by team',hbars([['Finance',114,R,'114%'],['Human resources',118,R,'118%'],['Project coordinators',112,R,'112%'],['Communications',107,R,'107%'],['Events',110,R,'110%'],['Administrative support',107,R,'107%']],{max:130,ref:{v:100,label:'100% capacity'},x0:150}),'Every team runs over capacity at 140 productive hours per FTE.','<p>Demand hours come from team leads and recurring calendars, divided by productive hours per FTE. Over 105% for more than a quarter is not sustainable.</p>')+figWrap('Space per researcher by lab',hbars([['Lab A',210,R],['Lab E',185,B],['Lab B',165,B],['Lab G',150,B],['Lab C',140,B],['Lab H',130,B],['Lab D',120,B],['Lab F',95,G]],{unit:' sq ft',ref:{v:145,label:'Median 145'},x0:70}),'Lab A is well above the median, Lab F is crowded.','<p>Square feet of assigned lab space divided by current lab headcount. A wide gap is a reason to look, not a decision.</p>'),
+ rows:[['People','Three open roles, and finance and HR are the most stretched. Fill roles first, then review how work is split.'],['Space','Lab F is crowded and Lab A has room. A swap of one bay would balance both.'],['Next','Space walk-through with both PIs before any change.']],
+ act:'Approve filling the three open roles and a walk-through with Labs A and F.'},
+{n:'Annual',t:'Operating plan and annual report inputs',p:'FY2026 · illustrative',k:[['Operating budget','$6.3M','Four fund groups'],['Sponsored portfolio','$30.0M','Active awards, all sponsors'],['Training current','92%','All staff and researchers']],
+ f:()=>figWrap('Active awards by sponsor type',hbars([['Federal',18.6,B,'$18.6M'],['Foundation',6.3,B,'$6.3M'],['Corporate',5.1,B,'$5.1M']],{x0:110}),'Federal sponsors are 62% of the portfolio.','<p>Concentration in federal funding is a risk to plan for. Foundation and corporate growth would spread that risk.</p>')+figWrap('Days to close an HR action',slope(24,16,'FY2025','FY2026',v=>v+' d','−33%'),'Faster hiring and changes after one tracker and a weekly check.','<p>Shown, not attributed. Volume and mix also changed, so the annual report states both.</p>'),
+ rows:[['Plan','Hold core operating flat, fund fellowships first, fill the open roles and prepare for Momentum.'],['Report','Inputs for the annual President’s report: research highlights, people, space and finances.'],['Risk','Federal funding concentration, the 2027 endowment tax and the Momentum cutover. Each is in the risk register with an owner.']],
+ act:'Approve the FY27 operating plan and the three priorities for the year.'}];
+let ri=1;
+function renderTabs(){$('rtabs').innerHTML=RPT.map((r,i)=>`<button type="button" aria-pressed="${i===ri}" data-r="${i}">${r.n}</button>`).join('')}
+function renderReport(){const r=RPT[ri];$('report').innerHTML=`<p class="eyebrow">McGovern Institute · Prepared for the Faculty Director</p><h3>${r.t}</h3><p class="source" style="margin-top:2px">${r.p} · fictional sample</p><span class="flag">SYNTHETIC SCENARIO · NOT MIT ACTUALS</span><div class="grid g3">${r.k.map(k=>`<div class="tile kpi"><span class="lab">${k[0]}</span><strong>${k[1]}</strong><small>${k[2]}</small></div>`).join('')}</div><div class="figs">${r.f()}</div><div class="scroll"><table><tbody>${r.rows.map(x=>`<tr><th style="width:24%">${x[0]}</th><td>${x[1]}</td></tr>`).join('')}</tbody></table></div><div class="call"><p class="lab">Decision requested · proposed, not approved</p><p><strong>${r.act}</strong></p></div><div class="row no-print" style="margin-top:10px"><button class="btn primary" onclick="window.print()">Print this report</button></div>`}
+function setReport(i){ri=i;renderTabs();renderReport()}
+/* ---------- finance ---------- */
+const FND=[['Core operating',2400,880,620,760],['Center endowment income',1800,610,520,650],['Current-use gifts',900,340,210,320],['Fellowship programs',1200,430,480,330]];
+let CUT=0;const budOf=f=>f[0]==='Core operating'?f[1]*(1-CUT/100):f[1];
+let SHOCK=0;const MO=['Jul','Aug','Sep','Oct','Nov','Dec','Jan','Feb','Mar','Apr','May','Jun'],ACT=4,W8=[.22,.24,.26,.28],SD=.15;
+function Phi(z){const t=1/(1+.2316419*Math.abs(z)),d=.3989423*Math.exp(-z*z/2),p=d*t*(.3193815+t*(-.3565638+t*(1.781478+t*(-1.821256+t*1.330274))));return z>0?1-p:p}
+function fundCalc(){return FND.map(f=>{const [n,,sp,cm,fc]=f,bud=Math.round(budOf(f)),fcs=fc*(1+SHOCK/100),rest=(cm+fcs)/(12-ACT);let c=0;const path=MO.map((m,k)=>{c+=k<ACT?sp*W8[k]:rest;return c});const end=sp+cm+fcs,avail=bud-sp-cm;return {n,bud,sp,cm,fcs,end,bal:bud-end,path,pace:sp/bud,pOver:fcs>0?1-Phi((avail/fcs-1)/SD):0,cross:path.findIndex(v=>v>bud+1e-9)}})}
+function small(f){const W=280,H=128,x0=34,w=W-x0-10,top=Math.max(f.bud,f.end)*1.08,y=v=>10+(1-v/top)*88,x=k=>x0+k*w/11,over=f.end>f.bud;
+ const act=f.path.slice(0,ACT).map((v,k)=>`${x(k)},${y(v)}`).join(' '),prj=f.path.slice(ACT-1).map((v,k)=>`${x(k+ACT-1)},${y(v)}`).join(' ');
+ const hi=f.path.map((v,k)=>k<ACT?v:v+f.fcs*SD*(k-ACT+1)/(12-ACT)),lo=f.path.map((v,k)=>k<ACT?v:v-f.fcs*SD*(k-ACT+1)/(12-ACT));
+ const band=MO.map((m,k)=>k>=ACT-1?`${x(k)},${y(hi[k])}`:'').filter(Boolean).join(' ')+' '+MO.map((m,k)=>k>=ACT-1?`${x(k)},${y(lo[k])}`:'').filter(Boolean).reverse().join(' ');
+ return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${f.n}: projected ${Math.round(f.end)}K against budget ${f.bud}K" style="max-width:380px"><line x1="${x0}" x2="${x0+w}" y1="${y(0)}" y2="${y(0)}" stroke="${L}"/><line x1="${x0}" x2="${x(11)}" y1="${y(f.bud/12)}" y2="${y(f.bud)}" stroke="#b9c6cc" stroke-dasharray="3 3"/><line x1="${x0}" x2="${x0+w}" y1="${y(f.bud)}" y2="${y(f.bud)}" stroke="${G}" stroke-width="1.6"/><text x="${x0+2}" y="${y(f.bud)-4}" class="a" fill="${G}">Budget ${k$(f.bud)}</text><polygon points="${band}" fill="${over?R:B}" fill-opacity=".12"/><polyline points="${act}" fill="none" stroke="${B}" stroke-width="2.4"/><polyline points="${prj}" fill="none" stroke="${over?R:B}" stroke-width="2" stroke-dasharray="5 3"/><circle cx="${x(11)}" cy="${y(f.end)}" r="4" fill="${over?R:B}"/><line x1="${x(ACT-1)}" x2="${x(ACT-1)}" y1="8" y2="${y(0)}" stroke="${L}"/><text x="${x(ACT-1)+3}" y="${y(0)-4}" class="a">Oct close</text>${[0,3,6,9,11].map(k=>`<text x="${x(k)}" y="${H-4}" text-anchor="middle" class="a">${MO[k]}</text>`).join('')}</svg>`}
+function renderFinance(){const fs=fundCalc();
+ $('ftable').innerHTML=fs.map(f=>`<tr><td>${f.n}</td><td class="n">${f.bud.toLocaleString()}</td><td class="n">${f.sp}</td><td class="n">${f.cm}</td><td class="n">${Math.round(f.fcs)}</td><td class="n" style="font-weight:700;color:${f.bal<0?R:GR}">${f.bal<0?'−':'+'}${Math.abs(Math.round(f.bal))}</td></tr>`).join('')+`<tr><th>All funds</th><th class="n">${fs.reduce((a,f)=>a+f.bud,0).toLocaleString()}</th><th class="n">${fs.reduce((a,f)=>a+f.sp,0)}</th><th class="n">${fs.reduce((a,f)=>a+f.cm,0)}</th><th class="n">${Math.round(fs.reduce((a,f)=>a+f.fcs,0))}</th><th class="n">${Math.round(fs.reduce((a,f)=>a+f.bal,0))}</th></tr>`;
+ $('sdf').innerHTML=fs.map(f=>`<div class="sdf-cell"><div class="sdf-top"><b>${f.n}</b><span style="color:${f.bal<0?R:GR};font-weight:700">${f.bal<0?'Short ':'Left '}${k$(Math.abs(f.bal))}</span></div>${small(f)}<p class="sdf-meta">Spent ${Math.round(f.pace*100)}% vs 33% straight-line · chance of overspend <b style="color:${f.pOver>=.5?R:f.pOver>=.2?G:GR}">${Math.round(f.pOver*100)}%</b>${f.cross>=0?` · crosses budget in ${MO[f.cross]}`:''}</p></div>`).join('');
+ if(typeof renderTrack==='function'&&CTRL_READY)renderTrack();
+ const short=fs.filter(f=>f.bal<0),room=fs.filter(f=>f.bal>0&&f.n==='Core operating')[0];
+ $('ftrade').innerHTML=(short.length?`${short.map(f=>`<b>${f.n}</b> ${k$(-f.bal)} short`).join(', ')} by June. ${room?`Cover the gap first from eligible center or sponsored lines. Core operating projects ${k$(room.bal)} left and can cover the rest only where fund terms allow.`:'No unrestricted room is left. In order, pause uncommitted spending in the short funds, review whether underused endowed funds can be rebalanced within their terms, as MIT has asked units to consider, and only then ask the Dean’s office.'}`:'Every fund stays within budget at this cost shock and allocation. Hold the forecast and review again next month.')+(short.length?' Any shortfall is a red alert in the tracker.':'')}
+/* ---------- research ---------- */
+const AW=[['Award A','Federal',85,62],['Award B','Federal',40,58],['Award C','Foundation',95,97],['Award D','Corporate',30,25],['Award E','Federal',60,61],['Award F','Foundation',70,48],['Award G','Federal',50,72],['Award H','Federal',20,18]];
+function flag(a){if(a[2]>=90)return['Closeout','t-gov','Start closeout with the PI and sponsored programs'];if(a[3]-a[2]>15)return['Ahead of pace','t-no','Review commitments with the PI before the next charge'];if(a[2]-a[3]>20)return['Behind pace','t-def','Ask the PI about hiring or a no-cost extension'];return['On pace','t-ok','No action']}
+function renderResearch(){$('bfig').innerHTML=fig('Spending pace against time',burn(AW),'Green band is on pace. Red is ahead of pace, gold is behind, dark is closing out.','<p>Each dot is an award. The dashed line is perfectly even spending. Dots well above it are spending faster than time and may run out early. Dots well below may need a no-cost extension or have unspent effort.</p>');
+ $('mixfig').innerHTML=fig('Active awards by sponsor type',hbars([['Federal',18.6,B,'$18.6M'],['Foundation',6.3,B,'$6.3M'],['Corporate',5.1,B,'$5.1M']],{x0:110}),'$30.0M active across eight sample awards and the wider portfolio.','<p>Federal, foundation and corporate sponsors each have different terms, reporting and audit needs. The Assistant Director for Research Administration owns compliance. The director makes sure it is resourced and visible.</p>');
+ $('atable').innerHTML=AW.map(a=>{const f=flag(a);return `<tr><td>${a[0]}</td><td>${a[1]}</td><td class="n">${a[2]}%</td><td class="n">${a[3]}%</td><td><span class="tag ${f[1]}">${f[0]}</span></td><td>${f[2]}</td></tr>`}).join('')}
+/* ---------- people ---------- */
+const TEAMS=[['Finance',4,640],['Human resources',2,330],['Project coordinators',3,470],['Communications',2,300],['Events',1.5,230],['Administrative support',4,600]];let PH=140;
+function renderPeople(){$('pctl').innerHTML=`<label>Productive hours per FTE a month <output id="pho">${PH}</output><input type="range" id="ph" min="110" max="160" step="5" value="${PH}" aria-label="Productive hours per FTE"></label>`;drawPeople()}
+function drawPeople(){const rows=TEAMS.map(t=>[t[0],Math.round(t[2]/(t[1]*PH)*100)]);
+ $('pfig').innerHTML=fig('Workload against capacity by team',hbars(rows.map(r=>[r[0],r[1],r[1]>105?R:r[1]>95?G:B,r[1]+'%']),{max:Math.max(130,...rows.map(r=>r[1])),ref:{v:100,label:'100% capacity'},x0:150}),`${rows.filter(r=>r[1]>105).length} teams over 105% at ${PH} productive hours per FTE.`,'<p>Demand hours per month come from team leads and recurring calendars. Over 105% for a quarter means a backfill, a role change or work that stops.</p>');
+ $('htable').innerHTML=[['Financial assistant','Finance','Offer out',21,'Start date by mid-December'],['HR coordinator (backfill)','Human resources','Interviews',35,'Panel this week'],['Events assistant','Events','Posted',9,'Screen applicants next week']].map(h=>`<tr><td>${h[0]}</td><td>${h[1]}</td><td>${h[2]}</td><td class="n">${h[3]}</td><td>${h[4]}</td></tr>`).join('')}
+/* ---------- space ---------- */
+function renderSpace(){$('sfig').innerHTML=fig('Space per researcher by lab',hbars([['Lab A',210,R],['Lab E',185,B],['Lab B',165,B],['Lab G',150,B],['Lab C',140,B],['Lab H',130,B],['Lab D',120,B],['Lab F',95,G]],{unit:' sq ft',ref:{v:145,label:'Median 145'},x0:70}),'Eight of 22 labs shown. Lab A has room, Lab F is crowded.','<p>Assigned lab square feet divided by current lab headcount, from the annual space survey. A large gap starts a conversation with both PIs, not a reassignment.</p>');
+ $('efig').innerHTML=fig('Safety and EHS follow-up',pctBars([['Lab inspections done',82,'18 of 22'],['Chemical inventories current',91,'20 of 22'],['Required training current',92,'92%'],['Corrective actions closed',78,'7 of 9']],100),'Two corrective actions remain open, both with owners.','<p>Tracked with the building manager and MIT Environment, Health and Safety. Open corrective actions are reviewed every two weeks until closed.</p>');
+ const hc=350,g=.04,yrs=3,need=Math.round(hc*(Math.pow(1+g,yrs)-1)*145/100)*100;$('sneed').innerHTML=`At about 4% research headcount growth a year, the Institute would need roughly <b>${need.toLocaleString()} more square feet</b> of lab space by FY30 at today’s median of 145 sq ft per researcher. Raise this with the Faculty Director now, so it can go to the Dean and Provost in the next planning cycle.`}
+/* ---------- events ---------- */
+const EV=[['Dec','Holiday gathering','Events',40,8],['Jan','Faculty retreat','Events and director’s office',90,22],['Feb','Seminar series (4)','Events',60,10],['Mar','Donor visit and lab tours','Development and events',70,12],['Apr','Annual symposium','Events and communications',180,55],['May','Staff recognition','Director’s office',30,6],['Jun','Scolnick Prize lecture and dinner','Events and director’s office',120,30]];
+function renderEvents(){$('vfig').innerHTML=fig('Staff hours by month against events capacity',hbars(EV.map(e=>[e[0],e[3],e[3]>210?R:B,e[3]+' h']),{ref:{v:210,label:'Coordinator capacity 210 h'},x0:60,max:240}),'April’s symposium needs about 180 hours, close to the coordinator’s full month.','<p>Capacity is one events coordinator at about 1.5 FTE including part-time help. April needs extra hands from communications or a temporary assistant, decided by February.</p>');
+ $('vtable2').innerHTML=EV.map(e=>`<tr><td>${e[0]}</td><td>${e[1]}</td><td>${e[2]}</td><td class="n">${e[3]}</td><td class="n">${e[4]}</td></tr>`).join('')}
+/* ---------- compliance ---------- */
+function renderCompliance(){$('tfig2').innerHTML=fig('Mandatory training completion',pctBars([['Faculty',86],['Postdocs and researchers',91],['Graduate students',88],['Headquarters staff',97]],95),'Faculty and students are below the 95% goal.','<p>Reminders go out four and two weeks before deadlines, with a personal note from the director to anyone still open in the final week.</p>');
+ $('ctable').innerHTML=[['Outside professional activities reporting','Office of the Provost','Faculty','Annual cycle','<span class="tag t-def">Reminders out</span>'],['Mandatory trainings','Owning MIT offices','Everyone','Rolling','<span class="tag t-ok">On track</span>'],['Lab safety inspections','Environment, Health and Safety','Labs','Twice a year','<span class="tag t-def">4 open</span>'],['Space survey','MIT space planning','Labs and offices','Annual','<span class="tag t-ok">Scheduled</span>'],['Operating budget submission','Central finance','Director, Faculty Director','Spring','<span class="tag t-ok">Planned</span>'],['Annual report to the President','Office of the President','Institute','Summer','<span class="tag t-ok">Planned</span>'],['Salary certification','Vice President for Finance','PIs and finance team','Quarterly','<span class="tag t-ok">On track</span>'],['Momentum readiness · data cleanup, training, cutover','Business and Digital Transformation Office','Headquarters and lab administrators','Through July 2028','<span class="tag t-def">Cleanup 40%</span>'],['Poitras fellowship call','Poitras Center','Graduate students and postdocs','Window opens May 2027','<span class="tag t-ok">Planning</span>']].map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('')}
+/* ---------- coverage ---------- */
+const COV=[['Leadership, people and events',[['Direct operations and set strategy, build consensus','Leadership reports','reports'],['Work with the Provost’s Office, School of Science and DLCIs','Working across MIT','context'],['Change management and communications','Policy and system triage','sub-triage'],['Staff meetings, new systems and processes','Momentum readiness','sub-cal'],['HR oversight, staffing, workload and training','Staffing and workload','people'],['Recruitment, retention and recognition','Open roles','sub-hiring'],['Equity and belonging','Development and belonging','sub-dev'],['Events oversight and coordinator support','Events','events'],['Plan ahead across every unit','Operating calendar','calendar']]],
+['Finance, research and space',[['Finance oversight and financial strategy','Budget by fund','finance'],['Annual operating budget and plan','Annual report','reports:3'],['Reports and projections','Spend-down forecast','sub-sdf'],['Trade-offs and stewardship of funds','Trade-off','sub-trade'],['Clear owners for every finance and admin process','RACI','sub-raci'],['Audit, regulatory and research administration','Sponsored awards','research'],['Student funding','Budget by fund','sub-ledger'],['Facilities, space planning, EHS and long-term need','Space and safety','space']]],
+['Compliance and qualifications',[['MIT policies, OPA reporting, mandatory training','Compliance calendar','sub-cal'],['Serve on MIT committees, triage new policies','Policy triage','sub-triage'],['Identify, track and escalate risks','Risk register','sub-risk'],['Deadlines, flags and alerts','Tracker','sub-track'],['Seven years of management in university administration','Career profile','cp:qualifications'],['Supervising, recruiting and developing staff','Career profile','cp:qualifications'],['Analytical, organizational and project management','First 90 days','plan'],['Financial and HR systems, databases, accounting','Career profile','cp:qualifications'],['Research administration with federal, corporate and foundation sponsors','Sponsored awards','research']]]];
+function renderCoverage(){$('covgrid').innerHTML=COV.map(([h,items],gi)=>`<div class="cov" id="cov-g${gi}"><h3>${h}</h3><ul>${items.map(([a,b,t])=>`<li><span>${a}</span>${t.startsWith('cp:')?`<a href="career-profile.html#${t.slice(3)}">${b}</a>`:t.startsWith('reports:')?`<button type="button" onclick="go('reports');setReport(${t.split(':')[1]})">${b}</button>`:`<button type="button" onclick="go('${t}')">${b}</button>`}</li>`).join('')}</ul></div>`).join('')}
+/* ---------- sub-index and full index ---------- */
+const IDX=[['reports','Reports','Leadership reports',[['Weekly operations brief',"go('reports');setReport(0)"],['Monthly financial report',"go('reports');setReport(1)"],['Quarterly people and space review',"go('reports');setReport(2)"],['Annual operating plan',"go('reports');setReport(3)"]]],
+['finance','Finance','Budget and forecast',[['Fund ledger','sub-ledger'],['Spend-down forecast','sub-sdf'],['Trade-off for the Faculty Director','sub-trade']]],
+['research','Research','Research administration',[['Spending pace','bfig'],['Sponsor mix','mixfig'],['Award flags and next steps','sub-awards']]],
+['people','People','Staffing and development',[['Workload against capacity','pfig'],['Development and belonging','sub-dev'],['Open roles','sub-hiring']]],
+['space','Space','Space and safety',[['Space per researcher','sfig'],['Safety and EHS follow-up','efig'],['Long-term space need','sub-longterm']]],
+['events','Events','Events',[['Staff hours by month','vfig'],['Events calendar','sub-calendar']]],
+['compliance','Compliance','Compliance and change',[['Training completion','tfig2'],['Policy and system triage','sub-triage'],['Compliance calendar','sub-cal']]],
+['calendar','Calendar','Annual operating calendar',[['Calendar wheel','wheelfig'],['Month by month','sub-month'],['Next 90 days','sub-next'],['How it is handled, and the improvement','sub-how']]],
+['controls','Controls','Controls, risks and alerts',[['RACI · who does what','sub-raci'],['Risk register','sub-risk'],['Tracker and alert rules','sub-track'],['Escalation path','sub-esc']]],
+['plan','First 90 days','First 90 days',[['Days 1 to 30','sub-d30'],['Days 31 to 60','sub-d60'],['Days 61 to 90','sub-d90']]],
+['coverage','Coverage','Posting coverage',[['Leadership, people and events','cov-g0'],['Finance, research and space','cov-g1'],['Compliance and qualifications','cov-g2']]],
+['sources','Sources','Sources and assumptions',[],'Published sources and what is synthetic.']];
+const act=t=>t.includes('(')?t:`go('${t}')`;
+function buildNav(){$('navwrap').innerHTML=IDX.map(([id,lab,long,subs])=>subs.length<2?`<div class="ni"><button type="button" onclick="go('${id}')">${lab}</button></div>`:`<div class="ni"><button type="button" onclick="go('${id}')" aria-haspopup="true">${lab}<span class="car" aria-hidden="true">▾</span></button><div class="sub" role="menu" aria-label="${long} sections">${subs.map(([l,t])=>`<button type="button" role="menuitem" onclick="${act(t)}">${l}</button>`).join('')}</div></div>`).join('')+`<div class="ni" style="margin-left:auto"><button type="button" class="fi-btn" aria-haspopup="dialog" onclick="document.getElementById('fidx').showModal()">Full index</button></div>`;
+ $('fidx-grid').innerHTML=IDX.map(([id,lab,long,subs,desc],i)=>`<section><h3><button type="button" onclick="go('${id}')">${i+1}. ${long}</button></h3>${subs.length<2?(desc?`<p class="source" style="margin-top:2px">${desc}</p>`:''):`<ul>${subs.map(([l,t])=>`<li><button type="button" onclick="${act(t)}">${l}</button></li>`).join('')}</ul>`}</section>`).join('')}
+/* ---------- events ---------- */
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.r!==undefined){setReport(+b.dataset.r);return}
+ if(b.classList.contains('zoom')){const f=b.closest('.fig');$('zt').textContent=f.querySelector('.fig-h b').textContent;const z=$('zb');z.innerHTML='';z.appendChild(f.querySelector('svg').cloneNode(true));const c=document.createElement('p');c.className='source';c.textContent=f.querySelector('figcaption').textContent;z.appendChild(c);const m=document.createElement('div');m.className='more';m.appendChild(f.querySelector('template').content.cloneNode(true));z.appendChild(m);$('zd').showModal()}});
+document.addEventListener('input',e=>{const t=e.target;
+ if(t.id==='shock'){SHOCK=+t.value;$('sho').textContent=t.value+'%';renderFinance()}
+ else if(t.id==='cut'){CUT=+t.value;$('cuto').textContent=t.value+'%';renderFinance()}
+ else if(t.id==='ph'){PH=+t.value;$('pho').textContent=t.value;drawPeople();if(CTRL_READY)renderTrack()}});
+function spy(){const y=64+innerHeight*.3;let cur=null;IDX.forEach(([id])=>{const el=$(id);if(el&&el.getBoundingClientRect().top<=y)cur=id});document.querySelectorAll('nav .ni>button').forEach(b=>b.setAttribute('aria-current',String(!!cur&&b.getAttribute('onclick')===`go('${cur}')`)))}
+addEventListener('scroll',spy,{passive:true});
+$('fctl').innerHTML=`<label>Uncommitted cost shock <output id="sho">0%</output><input type="range" id="shock" min="0" max="30" step="5" value="0" aria-label="Cost shock percent"></label><label>Cut to the Institute allocation <output id="cuto">0%</output><input type="range" id="cut" min="0" max="10" step="5" value="0" aria-label="Allocation cut percent"></label>`;
+function goHash(){const id=decodeURIComponent(location.hash.slice(1));if(id&&$(id))go(id)}
+addEventListener('load',()=>setTimeout(goHash,60));addEventListener('hashchange',goHash);
+
+/* ---------- controls: RACI, risk register, tracker ---------- */
+var CTRL_READY=false;
+const ROLES=[['d','Director'],['f','Faculty Director'],['a','AD Research Admin'],['h','HQ teams'],['p','PIs and labs'],['c','Central MIT']];
+const RACI=[
+['Annual budget and operating plan','Spring','R','A','C','C','C','C','Budget Office, Provost'],
+['Monthly financial review and control','Monthly','A','I','R','R','I','I','VPF, Audit'],
+['Year-end forecast and trade-offs','Monthly','R','A','C','C','I','I','VPF'],
+['Proposal budgets and submission','Per proposal','I','I','R','C','R','A','Research Administration Services'],
+['Award monitoring and closeout','Monthly','C','I','A','R','C','C','Research Administration Services'],
+['Payroll and salary certification','Quarterly','A','I','R','R','R','I','VPF'],
+['Gift and center fund terms','Monthly','A','C','C','R','I','C','Resource Development, VPF'],
+['Hiring, offers and HR actions','As needed','A','C','I','R','C','C','Human Resources'],
+['Term appointments and visas','60 days ahead','A','I','I','R','C','C','HR, International Scholars Office'],
+['Space assignment and new-lab setup','Annual, as needed','R','A','I','C','C','C','Campus planning, Facilities'],
+['Lab safety and corrective actions','Twice a year','R','I','I','C','A','C','EHS'],
+['Events and the Scolnick Prize','Calendar','A','C','I','R','I','',''],
+['OPA reporting and mandatory training','Annual, rolling','A','I','C','R','R','C','Provost, owning offices'],
+['Momentum readiness and cutover','Through July 2028','A','I','R','R','I','C','BDTO'],
+['Fellowship cycles · Poitras, Yang Tan','Annual','A','C','I','R','C','','']];
+let RSEL='all';
+function renderRaci(){
+ $('racictl').innerHTML=`<button type="button" data-role="all" aria-pressed="${RSEL==='all'}">All roles</button>`+ROLES.map(([k,n])=>`<button type="button" data-role="${k}" aria-pressed="${RSEL===k}">${n}</button>`).join('');
+ const hl=k=>RSEL!=='all'&&RSEL===k?' hl':'';
+ $('racihead').innerHTML=`<tr><th>Process</th><th>Cadence</th>${ROLES.map(([k,n])=>`<th class="rc${hl(k)}">${n}</th>`).join('')}</tr>`;
+ $('racibody').innerHTML=RACI.map(r=>`<tr><td>${r[0]}</td><td class="cad">${r[1]}</td>${ROLES.map(([k],i)=>{const v=r[2+i];return `<td class="rc${hl(k)}">${v?`<span class="rc-${v}">${v}</span>`:'<span class="rc-n">·</span>'}${k==='c'&&r[8]?`<small>${r[8]}</small>`:''}</td>`}).join('')}</tr>`).join('');
+ document.querySelector('table.raci').classList.toggle('dim',RSEL!=='all');
+ if(RSEL!=='all'){const i=ROLES.findIndex(x=>x[0]===RSEL),cnt=v=>RACI.filter(r=>r[2+i]===v).length;$('racinote').textContent=`${ROLES[i][1]} · accountable for ${cnt('A')}, responsible for ${cnt('R')}, consulted on ${cnt('C')}, informed on ${cnt('I')} of ${RACI.length} processes.`}
+ else $('racinote').textContent=`Fifteen recurring processes, one accountable owner each. The Director is accountable for ${RACI.filter(r=>r[2]==='A').length} and responsible for ${RACI.filter(r=>r[2]==='R').length} more.`}
+/* risk register · likelihood and impact 1 to 5 */
+const RISK=[
+['R1','Federal awards delayed or cut, leaving sponsored salaries uncovered','AD Research Admin',4,5,'Award notices over 30 days late. Salary charges on suspense accounts.','Bridge plan per lab. No new federal-only hires without six months of cover. Name eligible gift funds now.','up'],
+['R2','Institute allocation reduced as MIT absorbs the endowment tax from 2027','Director',4,4,'Budget call guidance and the allocation letter.','Model 5% and 10% cuts. List rebalancing options within gift terms before the budget call.','up'],
+['R3','Momentum cutover disrupts payroll, purchasing or reporting','Director',3,5,'Cleanup behind plan. Staff training under 90% a month before cutover. Parallel reports do not tie.','Local ambassador, cleanup sprints, and two months of parallel monthly reports.','flat'],
+['R4','Headquarters team over capacity, with single points of failure in finance and HR','Director',4,3,'Workload over 105% for a quarter. Any role open over 45 days.','Fill open roles first, cross-train, and write procedures for every monthly task.','up'],
+['R5','Not enough lab space for new faculty and growth','Director',3,4,'Median space per researcher under 130 sq ft. A new hire with no space plan.','Annual space walk-through and the long-term need taken to the Dean and Provost.','flat'],
+['R6','Gift or center funds charged outside donor terms','Director',2,5,'Charges to restricted funds with no terms check. Reconciliation exceptions.','A one-page terms summary for every fund and a monthly review of restricted charges.','flat'],
+['R7','EHS corrective actions overdue','PIs, Director',2,5,'Any action open over 30 days.','Review every two weeks with EHS until closed.','flat'],
+['R8','Shared imaging facility fees fall short of costs as grants shrink','Imaging center lead, Director',3,3,'Booked scan hours down over 10% year on year.','Quarterly usage review and an early conversation on rates.','up'],
+['R9','Award closeouts late or unallowable costs found','AD Research Admin',2,4,'Awards at 90% of time with no closeout started.','Start closeout at 90% of time, with the PI and Research Administration Services.','down'],
+['R10','Term appointments or visas lapse','HQ HR',2,4,'A term ending within 60 days with no renewal started.','Monthly report of terms ending in the next 120 days.','flat'],
+['R11','Fellowship cycle deadlines missed','Project coordinator',2,3,'Call not issued by March.','Fellowship calendar set each September for the year.','down'],
+['R12','Mandatory training or OPA reporting incomplete','HQ HR',3,2,'Completion under 95% two weeks before a deadline.','Reminders at four and two weeks, and a personal note in the final week.','flat']];
+const band=s=>s>=15?'r':s>=8?'a':'g',BC={r:R,a:G,g:GR},BF={r:'#f6dfe3',a:'#f8eedc',g:'#e5efe9'},TR={up:'<span style="color:#a51c30;font-weight:700">Rising</span>',down:'<span style="color:#35644e;font-weight:700">Easing</span>',flat:'Steady'};
+function heat(){const W=320,H=270,x0=48,y0=8,c=42,X=l=>x0+(l-1)*c,Y=i=>y0+(5-i)*c;let s=`<svg viewBox="0 0 ${W} ${H}" style="max-height:300px;max-width:350px" role="img" aria-label="Risk heat map, likelihood by impact">`;
+ for(let l=1;l<=5;l++)for(let i=1;i<=5;i++)s+=`<rect x="${X(l)}" y="${Y(i)}" width="${c-2}" height="${c-2}" rx="3" fill="${BF[band(l*i)]}"/>`;
+ const cell={};RISK.forEach(r=>{const k=r[3]+'-'+r[4];(cell[k]=cell[k]||[]).push(r)});
+ Object.values(cell).forEach(g=>g.forEach((r,j)=>{const n=g.length,cx=X(r[3])+(c-2)/2+(n>1?(j-(n-1)/2)*15:0),cy=Y(r[4])+(c-2)/2+(n>2?(j%2?6:-6):0);s+=`<circle cx="${cx}" cy="${cy}" r="${n>1?8:10}" fill="${BC[band(r[3]*r[4])]}" stroke="#fff" stroke-width="1.5"><title>${r[0]} · ${r[1]} · ${r[3]}×${r[4]}=${r[3]*r[4]}</title></circle><text x="${cx}" y="${cy+3}" text-anchor="middle" font-size="${n>1?7.5:8.5}" fill="#fff" font-weight="700">${r[0]}</text>`}));
+ for(let k=1;k<=5;k++)s+=`<text x="${X(k)+(c-2)/2}" y="${y0+5*c+14}" text-anchor="middle" class="a">${k}</text><text x="${x0-8}" y="${Y(k)+(c-2)/2+4}" text-anchor="end" class="a">${k}</text>`;
+ return s+`<text x="${x0+2.5*c}" y="${H-4}" text-anchor="middle" class="a">Likelihood</text><text x="12" y="${y0+2.5*c}" text-anchor="middle" class="a" transform="rotate(-90 12 ${y0+2.5*c})">Impact</text></svg>`}
+function renderRisk(){const rs=RISK.slice().sort((a,b)=>b[3]*b[4]-a[3]*a[4]),n=b=>RISK.filter(r=>band(r[3]*r[4])===b).length;
+ $('rheat').innerHTML=fig('Risk heat map · likelihood by impact',heat(),`${n('r')} red, ${n('a')} amber, ${n('g')} green across ${RISK.length} risks.`,'<p>Each risk is scored 1 to 5 for likelihood and impact. A score of 15 or more is red and goes to the Faculty Director in the weekly brief. 8 to 14 is amber and reviewed monthly. Scores are synthetic and would be set with the owners in the first 60 days.</p>');
+ $('rsum').innerHTML=`<h3 style="font-size:17px">How the register works</h3><ul class="steps"><li>Reviewed monthly with the Assistant Director for Research Administration and team leads, quarterly with the Faculty Director.</li><li>Every risk has one owner, an early-warning sign and a response.</li><li>Red risks appear in the tracker automatically, so nothing waits for the next review.</li></ul><p class="lab" style="margin-top:10px">Grounded in published MIT context</p><ul class="steps"><li>Federal research awards down more than 20% and campus research down 10% (MIT president, May 2026).</li><li>An 8% endowment tax from 2027, about 10% of MIT’s central budget.</li><li>Momentum, MIT’s move from SAP to Oracle Cloud, March 2026 to July 2028.</li></ul>`;
+ $('rtable').innerHTML=rs.map(r=>{const s=r[3]*r[4],b=band(s);return `<tr><td><b>${r[0]}</b></td><td>${r[1]}</td><td>${r[2]}</td><td class="n"><span class="tag ${b==='r'?'t-no':b==='a'?'t-def':'t-ok'}">${r[3]}×${r[4]} = ${s}</span></td><td>${r[5]}</td><td>${r[6]}</td><td class="cad">${TR[r[7]]}</td></tr>`}).join('')}
+/* tracker and alert rules · as of 21 November 2026 */
+const AR=[['A1','A fund projects a year-end shortfall','Red','Director and Faculty Director'],['A2','Chance of overspend is 50% or more','Amber','Director'],['A3','Award spending is more than 15 points ahead of time','Amber','AD Research Admin and PI'],['A4','Award reaches 90% of time with no closeout started','Amber','AD Research Admin'],['A5','Award spending is more than 20 points behind time','Amber','AD Research Admin and PI'],['A6','Salary certification under 90% five business days before the deadline','Amber, Red if missed','Finance team'],['A7','Term appointment ends within 60 days with no renewal started','Red','HR and PI'],['A8','Team workload over 105% for a quarter','Amber','Director'],['A9','A role open over 45 days','Amber','HR'],['A10','EHS corrective action open over 30 days','Red','PI and Director'],['A11','Training under 95% within two weeks of the deadline','Amber','HR and Director'],['A12','Momentum milestone more than two weeks behind','Amber, Red over four weeks','Director'],['A13','Tracker item past due','Amber, Red after 10 days','Owner, then weekly brief'],['A14','Risk scored 15 or more','Red','Faculty Director']];
+let TF='all';
+function trackItems(){const it=[],fs=fundCalc();
+ fs.forEach(f=>{if(f.bal<0)it.push([`Fund shortfall · ${f.n}`,'Finance','Director',`${k$(-f.bal)} short by June`,'A1','r']);else if(f.pOver>=.5)it.push([`Overspend risk · ${f.n}`,'Finance','Director',`${Math.round(f.pOver*100)}% chance of overspend`,'A2','a'])});
+ if(!it.length)it.push(['All four fund groups','Finance','Director','Within budget at current settings','A1','g']);
+ AW.forEach(a=>{const f=flag(a);if(f[0]==='Ahead of pace')it.push([`${a[0]} spending ahead`,'Research','AD Research Admin',`${a[3]}% spent at ${a[2]}% of time`,'A3','a']);else if(f[0]==='Closeout')it.push([`${a[0]} closeout`,'Research','AD Research Admin',`${a[2]}% of time, closeout not started`,'A4','a']);else if(f[0]==='Behind pace')it.push([`${a[0]} spending behind`,'Research','AD Research Admin',`${a[3]}% spent at ${a[2]}% of time`,'A5','a'])});
+ const over=TEAMS.filter(t=>t[2]/(t[1]*PH)*100>105).length;it.push(['Headquarters workload','People','Director',over?`${over} of ${TEAMS.length} teams over 105% at ${PH} h per FTE`:`No team over 105% at ${PH} h per FTE`,'A8',over?'a':'g']);
+ it.push(['Open roles','People','HR coordinator','Longest open 35 days','A9','g']);
+ [['Q2 salary certification','Finance','Finance team','62% certified, due 5 December','A6','a'],
+  ['Postdoc term appointment · Lab K','People','HR coordinator','Ends 9 January, no renewal started','A7','r'],
+  ['Fume hood corrective action · Lab F','Space and safety','PI, Lab F','Open 34 days','A10','r'],
+  ['Labeling corrective action · Lab C','Space and safety','PI, Lab C','Open 12 days','A10','g'],
+  ['Faculty mandatory training','Compliance','HR coordinator','86%, deadline 5 December','A11','a'],
+  ['Momentum data cleanup','Systems','Director','40% done against 55% planned','A12','a'],
+  ['Space request decision · Lab F','Space and safety','Director','12 days past due','A13','r'],
+  ['Newest faculty lab fit-out','Space and safety','Director','Equipment install by 15 January, on schedule','A13','g'],
+  ['Poitras fellowship call','Fellowships','Project coordinator','Call drafted, window opens May 2027','A13','g']].forEach(x=>it.push(x));
+ const hi=RISK.filter(r=>r[3]*r[4]>=15);if(hi.length)it.push(['Risks scored 15 or more','Risk','Director',`${hi.map(r=>r[0]).join(', ')} · see the register`,'A14','r']);
+ const o={r:0,a:1,g:2};return it.sort((a,b)=>o[a[5]]-o[b[5]])}
+const FL={r:['Red','t-no','Faculty Director · weekly brief'],a:['Amber','t-def','Director · weekly HQ meeting'],g:['Green','t-ok','Owner']};
+function renderTrack(){const it=trackItems(),c=k=>it.filter(x=>x[5]===k).length;
+ $('tkpi').innerHTML=['r','a','g'].map(k=>`<div class="tile kpi tk-${k}"><span class="lab">${FL[k][0]} flags</span><strong>${c(k)}</strong><small>${k==='r'?'Named in the Faculty Director’s brief':k==='a'?'Reviewed at the weekly HQ meeting':'On track, owner keeps watch'}</small></div>`).join('');
+ $('tfilt').innerHTML=[['all','All '+it.length],['r','Red '+c('r')],['a','Amber '+c('a')],['g','Green '+c('g')]].map(([k,l])=>`<button type="button" data-tf="${k}" aria-pressed="${TF===k}">${l}</button>`).join('');
+ $('ttable').innerHTML=it.filter(x=>TF==='all'||x[5]===TF).map(x=>`<tr><td>${x[0]}</td><td>${x[1]}</td><td>${x[2]}</td><td>${x[3]}</td><td class="cad">${x[4]}</td><td><span class="tag ${FL[x[5]][1]}">${FL[x[5]][0]}</span></td><td class="cad">${FL[x[5]][2]}</td></tr>`).join('')}
+function renderRules(){$('arules').innerHTML=AR.map(r=>`<tr><td><b>${r[0]}</b></td><td>${r[1]}</td><td>${r[2]}</td><td>${r[3]}</td></tr>`).join('')}
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.role){RSEL=b.dataset.role;renderRaci()}
+ else if(b.dataset.tf){TF=b.dataset.tf;renderTrack()}});
+CTRL_READY=true;
+buildNav();renderTabs();renderReport();renderFinance();renderResearch();renderPeople();renderSpace();renderEvents();renderCompliance();renderCoverage();spy();
+renderRaci();renderRisk();renderRules();renderTrack();
+
+/* ---------- annual operating calendar · FY27, July 2026 to June 2027 ----------
+   position p is in months from 1 July 2026 (0 = 1 Jul, 4.67 = 21 Nov). len in months.
+   kind: mit = MIT central or sponsor deadline, inst = Institute activity, roll = rolling all year */
+const LANES=[['fin','Finance'],['ra','Research'],['ppl','People'],['spc','Space'],['evt','Events'],['cmp','Comply'],['ctr','Centers'],['sys','Systems']];
+const LANE_LONG={fin:'Finance and payroll',ra:'Research administration',ppl:'People and HR',spc:'Space and safety',evt:'Events and communications',cmp:'Compliance',ctr:'Centers and fellowships',sys:'Systems and Momentum'};
+const CAL=[
+['fin','Year-end close, periods 12 to 14',0,1.6,'mit','HQ finance',4,'VPF closing schedule. June 30 cutoff, then periods 12 to 14.'],
+['fin','Q4 salary certification',0.3,0.4,'mit','HQ finance',2,'Quarterly certification of April to June salary charges.'],
+['fin','Budget letter from the Provost and EVPT',3,0.9,'mit','Director',0,'Opens the FY28 budget cycle.'],
+['fin','Q1 salary certification',3.3,0.4,'mit','HQ finance',2,'Quarterly certification of July to September salary charges.'],
+['fin','FY28 budget build with the Faculty Director',4,3.6,'inst','Director',2,'Fund-level plan, center budgets and trade-offs. VPF training in early January.'],
+['fin','Q2 salary certification',6.3,0.4,'mit','HQ finance',2,'Quarterly certification of October to December salary charges.'],
+['fin','Budget submission due in NIMBUS',7.75,0.25,'mit','Director',12,'Last business day of February unless the Budget Letter says otherwise.'],
+['fin','Q3 salary certification',9.3,0.4,'mit','HQ finance',2,'Quarterly certification of January to March salary charges.'],
+['fin','Central salary budget increases',11,0.6,'mit','HQ finance',0,'Global budgeting, usually in June.'],
+['fin','FY27 year-end preparation',11,1,'inst','HQ finance',4,'Commitments, accruals and gift deadlines before June 30.'],
+['ra','Award burn-rate reviews',0,12,'roll','AD Research Admin',0,'Monthly with each lab. Flags feed the tracker.'],
+['ra','NIH October cycle',3,0.3,'mit','AD Research Admin',6,'Standard sponsor cycle. Files reach Research Administration Services before the sponsor date.'],
+['ra','Winter break proposal deadlines',5.75,0.55,'mit','AD Research Admin',2,'Research Administration Services adjusts internal due dates over the break.'],
+['ra','NIH February cycle',7,0.3,'mit','AD Research Admin',6,'Standard sponsor cycle.'],
+['ra','Closeout sweep for June end dates',9,2,'inst','AD Research Admin',4,'Awards ending June 30 start closeout at 90% of time.'],
+['ra','NIH June cycle',11,0.3,'mit','AD Research Admin',6,'Standard sponsor cycle.'],
+['ppl','Sponsored research staff reviews',3,2,'mit','HQ HR',4,'Reviews in October and November. Increases January 1.'],
+['ppl','Support staff reviews',6,2,'mit','HQ HR',4,'Reviews in January and February. Increases April 1.'],
+['ppl','Mid-year development check-ins',6,1,'inst','Director',0,'Development plans reviewed twice a year.'],
+['ppl','Faculty salary review support',7,2,'mit','Faculty Director',2,'February and March. Increases July 1.'],
+['ppl','Other academic staff reviews',8,3,'mit','HQ HR',4,'Postdocs and other academic staff, March to May. Increases July 1.'],
+['ppl','Administrative staff reviews',9,3,'mit','Director',4,'April to June. Increases July 1.'],
+['spc','Space evaluation for F&A',0,2,'mit','Director',4,'Space inventory that drives indirect cost recovery, July and August.'],
+['spc','Space walk-through and long-term need',2,1,'inst','Director',2,'Before the budget letter, so needs reach the Dean and Provost in time.'],
+['spc','Lab safety inspections',3,1,'inst','PIs',2,'With EHS, twice a year.'],
+['spc','Newest faculty lab fit-out',4,2.5,'inst','Director',4,'Equipment install by mid-January.'],
+['spc','Lab safety inspections',9,1,'inst','PIs',2,'With EHS, twice a year.'],
+['evt','Brain Scan newsletter, fall',3,0.5,'inst','Communications',6,'Three issues a year.'],
+['evt','Holiday gathering',5.4,0.4,'inst','Events',6,''],
+['evt','Faculty retreat',6.4,0.5,'inst','Events',10,''],
+['evt','Seminar series',7,0.5,'inst','Events',6,'Four seminars.'],
+['evt','Brain Scan newsletter, winter',7.55,0.45,'inst','Communications',6,'Three issues a year.'],
+['evt','Donor visit and lab tours',8.3,0.4,'inst','Events',8,'With development.'],
+['evt','Annual symposium',9.3,0.4,'inst','Events',16,'Largest event of the year.'],
+['evt','Staff recognition',10,0.35,'inst','Director',4,''],
+['evt','Brain Scan newsletter, spring',10.45,0.45,'inst','Communications',6,'Three issues a year.'],
+['evt','Scolnick Prize lecture and dinner',11.45,0.3,'inst','Events',20,'Presented each June.'],
+['cmp','Outside activities and COI disclosures',0,12,'roll','PIs',0,'MyCOI-OPA+ is rolling, with no single annual deadline. Prompts come with proposals and expiring disclosures.'],
+['cmp','Reports to the President',0,1.5,'mit','Director',4,'Annual report inputs over the summer.'],
+['cmp','Compliance calendar reset',2,0.5,'inst','Director',0,'Start of the academic year.'],
+['cmp','Mandatory training deadline',5.1,0.2,'inst','HQ HR',4,'Reminders at four and two weeks.'],
+['ctr','Center donor impact reports',2,1.5,'inst','Director',6,'Stewardship reports for center founders.'],
+['ctr','RareNet convening',4,0.5,'inst','Project coordinator',8,'Placement is illustrative.'],
+['ctr','Yang Tan fellowship selection',6,2,'inst','Project coordinator',8,'Placement is illustrative.'],
+['ctr','Poitras fellowship call and window',8,3,'inst','Project coordinator',8,'Window opens May 2027.'],
+['ctr','Fellow appointments ready',11,1,'inst','HQ HR',4,'Appointments ready for July 1 starts.'],
+['sys','Momentum implementation',0,12,'roll','Director',0,'March 2026 to July 2028. Design, configuration, testing and training.'],
+['sys','Subject experts in design sessions',1,2,'mit','HQ teams',0,'BDTO asks units for process experts. Placement is illustrative.'],
+['sys','Data cleanup sprint',4,2,'inst','Director',2,'Vendors, account mapping and open commitments.'],
+['sys','Role-based training waves',8,2,'mit','HQ teams',2,'Timing set by BDTO. Placement is illustrative.'],
+['sys','Ready for the new budgeting tool',10,2,'inst','Director',0,'The FY2028 budgeting solution launches in fall 2027.']];
+const MON=['Jul','Aug','Sep','Oct','Nov','Dec','Jan','Feb','Mar','Apr','May','Jun'],MONL=['July','August','September','October','November','December','January','February','March','April','May','June'];
+const NOW=4.67,KC={mit:R,inst:B,roll:'#9fb3bd'},KL={mit:['MIT or sponsor','t-no'],inst:['Institute','t-gov'],roll:['Rolling','t-ok']};
+let CM=4;
+const pDate=p=>{const m=Math.floor(p),y=m<6?2026:2027;return new Date(y,(m+6)%12,1+Math.round((p-m)*30))};
+const fD=d=>d.getDate()+' '+MONL[(d.getMonth()+6)%12].slice(0,3);
+const prepP=c=>c[2]-c[6]*7/30;
+function when(c){const s=c[2],e=c[2]+c[3];if(c[3]>=11.9)return'All year';if(c[3]<=.45){const f=s%1;return(f<.34?'Early ':f<.67?'Mid ':'Late ')+MONL[Math.floor(s)]}const m0=Math.floor(s),m1=Math.min(11,Math.floor(e-.01));return m0===m1?MONL[m0]:MON[m0]+' to '+MON[m1]}
+function pack(){const out=[];LANES.forEach(([k])=>{const it=CAL.map((c,i)=>[c,i]).filter(x=>x[0][0]===k).sort((a,b)=>a[0][2]-b[0][2]),tr=[];it.forEach(x=>{let t=tr.findIndex(e=>e<=x[0][2]+1e-6);if(t<0){t=tr.length;tr.push(0)}tr[t]=x[0][2]+x[0][3];out[x[1]]={t,n:0,k}});it.forEach(x=>out[x[1]].n=tr.length)});return out}
+function load(){return MON.map((m,i)=>CAL.filter(c=>c[4]!=='roll'&&c[2]<i+1&&c[2]+c[3]>i).length)}
+function wheel(){const C=330,r0=84,rw=27,gap=40,A=p=>(gap/2+p/12*(360-gap))*Math.PI/180,P=(r,a)=>[C+r*Math.sin(a),C-r*Math.cos(a)];
+ const sec=(ra,rb,a0,a1)=>{const [x0,y0]=P(rb,a0),[x1,y1]=P(rb,a1),[x2,y2]=P(ra,a1),[x3,y3]=P(ra,a0),lg=a1-a0>Math.PI?1:0;return `M${x0},${y0}A${rb},${rb} 0 ${lg} 1 ${x1},${y1}L${x2},${y2}A${ra},${ra} 0 ${lg} 0 ${x3},${y3}Z`};
+ const pk=pack(),R1=r0+LANES.length*rw;let s=`<svg viewBox="0 0 660 660" class="wheel" role="img" aria-label="Annual operating calendar wheel, July to June, eight rings of activity">`;
+ s+=`<path d="${sec(r0-4,R1+4,A(CM),A(CM+1))}" fill="#f6ead2"/>`;
+ LANES.forEach((l,i)=>{const a=r0+i*rw;s+=`<path d="${sec(a,a+rw-2,A(0),A(12))}" fill="${i%2?'#f4f6f7':'#eef2f4'}"/>`;const [lx,ly]=P(a+rw/2-1,0);s+=`<text x="${lx}" y="${ly+3.5}" text-anchor="middle" class="wl">${l[1]}</text>`});
+ for(let m=0;m<=12;m++){const [x0,y0]=P(r0-4,A(m)),[x1,y1]=P(R1+6,A(m));s+=`<line x1="${x0}" y1="${y0}" x2="${x1}" y2="${y1}" stroke="#fff" stroke-width="${m%3?1.2:2.6}"/>`}
+ CAL.forEach((c,i)=>{const li=LANES.findIndex(l=>l[0]===c[0]),a=r0+li*rw+1,h=(rw-4)/pk[i].n,ra=a+pk[i].t*h+.6,rb=ra+h-1.2,th=c[4]==='roll'?Math.max(3,h*.45):0;
+  s+=`<path d="${sec(th?rb-th:ra,rb,A(c[2])+.004,A(c[2]+c[3])-.004)}" fill="${KC[c[4]]}" data-cal="${i}"><title>${c[1]} · ${when(c)} · ${c[5]}</title></path>`});
+ MON.forEach((m,i)=>{const [x,y]=P(R1+20,A(i+.5));s+=`<text x="${x}" y="${y+4}" text-anchor="middle" class="wm${i===CM?' on':''}">${m}</text>`;s+=`<path d="${sec(r0-4,R1+32,A(i),A(i+1))}" fill="transparent" data-wm="${i}" style="cursor:pointer"><title>${MONL[i]}: open the month</title></path>`});
+ const [tx0,ty0]=P(r0-10,A(NOW)),[tx1,ty1]=P(R1+8,A(NOW));s+=`<line x1="${tx0}" y1="${ty0}" x2="${tx1}" y2="${ty1}" stroke="#22303a" stroke-width="1.6" stroke-dasharray="4 3"/>`;
+ s+=`<circle cx="${C}" cy="${C}" r="${r0-12}" fill="#fff"/><text x="${C}" y="${C-14}" text-anchor="middle" class="wc">FY27</text><text x="${C}" y="${C+4}" text-anchor="middle" class="wa">July 2026 to June 2027</text><text x="${C}" y="${C+20}" text-anchor="middle" class="wa">Dashed line is 21 Nov</text>`;
+ return s+'</svg>'}
+function renderCal(){$('wheelfig').innerHTML=fig('Calendar wheel · every unit, one year',wheel(),'Rings from the inside out are Finance, Research, People, Space, Events, Compliance, Centers and Systems. Red is an MIT or sponsor deadline, blue is the Institute’s own work, grey runs all year. Select a month to open it.','<p>Each ring is one area of the Institute. Overlapping activities in a ring are stacked. MIT and sponsor dates come from published MIT schedules. Institute dates are a proposed pattern, and anything marked illustrative would be confirmed with the owner.</p>');
+ const ld=load(),top=ld.slice().sort((a,b)=>b-a)[2];
+ $('mstrip').innerHTML=MON.map((m,i)=>`<button type="button" data-mo="${i}" aria-pressed="${i===CM}" class="${ld[i]>=top?'heavy':''}"><span>${m}</span><i style="height:${4+ld[i]*3}px"></i><b>${ld[i]}</b></button>`).join('');
+ renderMonth();renderNext()}
+function renderMonth(){const i=CM,act=CAL.filter(c=>c[2]<i+1&&c[2]+c[3]>i),prep=CAL.filter(c=>c[6]>0&&c[2]>=i+1&&prepP(c)<i+1&&prepP(c)>=i-.001),ld=load()[i],mit=act.filter(c=>c[4]==='mit').length;
+ const row=c=>`<li><span class="tag ${KL[c[4]][1]}">${KL[c[4]][0]}</span> <b>${c[1]}</b><small>${when(c)} · ${LANE_LONG[c[0]]} · ${c[5]}${c[6]&&c[4]!=='roll'?` · start by ${fD(pDate(prepP(c)))}`:''}${c[7]?` · ${c[7]}`:''}</small></li>`;
+ $('mbody').innerHTML=`<div class="mhead"><h3 style="font-size:19px">${MONL[i]} ${i<6?2026:2027}</h3><div class="row"><button type="button" class="btn" data-mstep="-1" aria-label="Previous month">Previous</button><button type="button" class="btn" data-mstep="1" aria-label="Next month">Next</button></div></div>
+ <p class="source" style="margin:2px 0 8px">${ld} activities, ${mit} set by MIT or a sponsor.${ld>=load().slice().sort((a,b)=>b-a)[2]?' One of the three busiest months, so plan cover and avoid new commitments.':''}</p>
+ <ul class="mlist">${act.filter(c=>c[4]!=='roll').map(row).join('')}</ul>
+ ${prep.length?`<p class="lab" style="margin-top:10px">Start preparing this month for</p><ul class="mlist">${prep.map(row).join('')}</ul>`:''}
+ <p class="source" style="margin-top:8px">Running all year · ${CAL.filter(c=>c[4]==='roll').map(c=>c[1]).join(', ')}.</p>`}
+function renderNext(){const a=NOW,b=NOW+3,ev=[];CAL.forEach(c=>{if(c[4]==='roll')return;const pp=prepP(c);if(c[6]&&pp>=a&&pp<b)ev.push([pp,'Start preparing',c]);if(c[2]>=a&&c[2]<b)ev.push([c[2],c[3]<=.3?'Due':c[4]==='mit'?'Window opens':'Begins',c])});ev.sort((x,y)=>x[0]-y[0]);
+ $('nextlist').innerHTML=ev.map(([p,t,c])=>`<tr><td class="cad">${fD(pDate(p))}</td><td>${t}</td><td><b>${c[1]}</b></td><td>${LANE_LONG[c[0]]}</td><td>${c[5]}</td><td><span class="tag ${KL[c[4]][1]}">${KL[c[4]][0]}</span></td></tr>`).join('');
+ $('nextnote').textContent=`${ev.length} start dates and deadlines between 21 November and ${fD(pDate(b))}. Each one enters the tracker ten days ahead with its owner.`}
+function ics(){const z=n=>String(n).padStart(2,'0'),dd=d=>d.getFullYear()+z(d.getMonth()+1)+z(d.getDate());let s='BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//Candidate work sample//McGovern FY27 operating calendar//EN\r\n';
+ CAL.forEach((c,i)=>{if(c[4]==='roll')return;const st=pDate(c[2]),en=pDate(c[2]+c[3]);if(en<=st)en.setDate(st.getDate()+1);s+=`BEGIN:VEVENT\r\nUID:mcg-fy27-${i}@candidate-sample\r\nDTSTAMP:20261121T120000Z\r\nDTSTART;VALUE=DATE:${dd(st)}\r\nDTEND;VALUE=DATE:${dd(en)}\r\nSUMMARY:[${LANE_LONG[c[0]]}] ${c[1]}\r\nDESCRIPTION:Owner ${c[5]}.${c[6]?' Start by '+fD(pDate(prepP(c)))+'.':''} ${c[7]} Synthetic sample.\r\nEND:VEVENT\r\n`});
+ s+='END:VCALENDAR\r\n';const u=URL.createObjectURL(new Blob([s],{type:'text/calendar'})),a=document.createElement('a');a.href=u;a.download='McGovern_FY27_operating_calendar.ics';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),500)}
+document.addEventListener('click',e=>{const w=e.target.closest('[data-wm]');if(w){CM=+w.dataset.wm;renderCal();return}
+ const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.mo!==undefined){CM=+b.dataset.mo;renderCal()}
+ else if(b.dataset.mstep){CM=(CM+ +b.dataset.mstep+12)%12;renderCal()}
+ else if(b.id==='icsbtn')ics()});
+renderCal();
+
+</script>
+</body>
+</html>
